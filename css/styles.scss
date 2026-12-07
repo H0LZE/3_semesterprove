@@ -14,6 +14,8 @@ $grid-breakpoints: (
 
 // 2. Include any default variable overrides here
 $link-decoration: none;
+$black: #111318;
+$white: #F2EBDD;
 
 // 3. Include remainder of required Bootstrap stylesheets
 @import "../node_modules/bootstrap/scss/variables";
@@ -21,7 +23,11 @@ $link-decoration: none;
 
 // 4. Include any default map overrides here
 $custom-colors: (
-	"farve": $cyan-400,
+	"morkebrun": #34241D,
+	"brun": #724D33,
+	"sand": #AD896B,
+
+	"cta": #F9B9C3,
 );
 
 $theme-colors: map-merge($theme-colors, $custom-colors);
