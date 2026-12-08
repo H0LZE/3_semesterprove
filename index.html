@@ -42,7 +42,7 @@
 <body>
 
 <!------- BOOTSTRAP NAVBAR ------->
-<nav class="navbar navbar-expand-lg py-2 navbar_root" aria-label="Hovednavigation">
+<nav class="navbar navbar-expand-lg py-2 navbar_root navbar_root--hero" aria-label="Hovednavigation">
 	<div class="container-fluid px-4 d-flex align-items-center justify-content-between position-relative navbar_container">
 
 		<!-- Forsidelogo uden aktivt menupunkt -->
@@ -83,6 +83,30 @@
 		</div>
 	</div>
 </nav>
+
+<!------- HERO SEKTION ------->
+<main>
+	<section class="hero position-relative overflow-hidden fw-medium" aria-labelledby="hero-title">
+
+		<!-- Hero-indhold -->
+		<div class="hero_content position-absolute text-black text-end text-lg-start">
+
+			<!-- Overskrift og beskrivelse -->
+			<h1 class="hero_title mb-1 mb-lg-2 text-nowrap text-lg-end" id="hero-title">DET BA’ KAF</h1>
+			<p class="hero_description mb-0 ms-sm-auto text-lg-end">Kom og nyd en lækker og smagfuld kaffe, der er lavet med kærlighed og omtanke</p>
+
+			<!-- Hero-knapper -->
+			<div class="hero_actions d-flex flex-wrap gap-3 justify-content-end">
+				<a class="btn rounded-pill bg-cta text-black hero_button" href="menukort.html">Menukort</a>
+				<a class="btn rounded-pill bg-white text-black hero_button" href="kontakt.html">Kontakt</a>
+			</div>
+		</div>
+
+		<!-- Scroll-ikon -->
+		<i class="icon-chevron-down hero_scroll position-absolute start-50 text-white lh-1" aria-hidden="true"></i>
+
+	</section>
+</main>
 
 
 

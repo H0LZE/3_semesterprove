@@ -127,9 +127,173 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 		translate: 0 -50%;
 	}
 }
-/* ------- NAVBAR ------- */
+/* -------------- NAVBAR -------------- */
 
 
+/* -------------- HERO -------------- */
+// Lægger navigationen oven på heroen.
+.navbar_root--hero {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	z-index: 1050;
+}
+
+// Holder heroens højde og klipper baggrundslagets kanter.
+.hero {
+	height: 420px;
+}
+
+// Lægger det slørede baggrundsbillede og gradient under indholdet.
+.hero::before {
+	position: absolute;
+	inset: -4px;
+	content: "";
+	//Gradient lavet med: https://cssgradient.io
+	background:
+		linear-gradient(180deg, rgba($black, 0) 65%, rgba($black, 0.62) 100%) center / cover no-repeat,
+		url("../assets/img/hero/hero_02.png") center / cover no-repeat;
+	filter: blur(2px);
+}
+
+// Placerer hero-indholdet over baggrunden.
+.hero_content {
+	top: 37%;
+	right: 1.5rem;
+	width: 76%;
+}
+
+// Giver overskriften displayfont og en fast linjehøjde.
+.hero_title {
+	font-family: "Dosis", sans-serif;
+	font-size: 40px;
+	line-height: 1;
+}
+
+// Beholder beskrivelsen kompakt og læsbar.
+.hero_description {
+	font-family: "Onest", sans-serif;
+	font-size: 15px;
+	line-height: 1.55;
+}
+
+// Skaber afstand mellem teksten og knapperne.
+.hero_actions {
+	margin-top: 36px;
+}
+
+// Sætter knappernes grundstørrelse og skrifttype.
+.hero_button {
+	min-width: 108px;
+	padding: 5px 16px;
+	font-family: "Onest", sans-serif;
+	font-size: 14px;
+	font-weight: 500;
+	transition: transform 160ms ease, filter 160ms ease;
+}
+
+// Løfter knappen ved hover og tastaturfokus.
+.hero_button:hover,
+.hero_button:focus-visible {
+	//Shadow lavet med: https://html-css-js.com/css/generator/box-shadow/
+	filter: drop-shadow(0 4px 10px rgba($black, 0.18)) brightness(0.96);
+	transform: translateY(-2px);
+}
+
+// Fører knappen tilbage ved klik.
+.hero_button:active {
+	transform: translateY(0);
+}
+
+// Centrerer scroll-ikonet og skalerer det med skærmbredden.
+.hero_scroll {
+	bottom: 4px;
+	font-size: clamp(24px, 3vw, 36px);
+	animation: hero-scroll-float 2.4s ease-in-out infinite;
+}
+
+// Bevæger scroll-ikonet roligt op og ned.
+@keyframes hero-scroll-float {
+	0%,
+	100% {
+		transform: translate(-50%, 0);
+	}
+
+	50% {
+		transform: translate(-50%, -6px);
+	}
+}
+
+// Tilpasser overskrift og beskrivelse på mellemstore skærme.
+@include media-breakpoint-between(sm, lg) {
+	.hero_title {
+		font-size: 44px;
+	}
+
+	.hero_description {
+		max-width: 400px;
+		font-size: 16px;
+	}
+}
+
+// Øger heroens højde på tablet.
+@include media-breakpoint-up(md) {
+	.hero {
+		height: 500px;
+	}
+}
+
+// Skifter til desktopbilledet og tilpasser heroens højde.
+@include media-breakpoint-up(lg) {
+	.hero {
+		height: 900px;
+	}
+
+	.hero::before {
+		//Gradient lavet med: https://cssgradient.io
+		background:
+			linear-gradient(180deg, rgba($black, 0) 65%, rgba($black, 0.62) 100%) center / cover no-repeat,
+			url("../assets/img/hero/hero_1.png") center / cover no-repeat;
+	}
+
+	// Placerer indholdet over billedets frie højre side.
+	.hero_content {
+		top: 34%;
+		right: 8%;
+		width: 40%;
+	}
+
+	// Skalerer overskriften til desktop.
+	.hero_title {
+		font-size: 75px;
+		line-height: 1;
+	}
+
+	// Giver beskrivelsen en fast maksimal linjebredde.
+	.hero_description {
+		max-width: 500px;
+		font-size: 25px;
+	}
+
+	// Øger afstanden til knapperne på desktop.
+	.hero_actions {
+		margin-top: 200px;
+	}
+
+	// Forstørrer knapperne på desktop.
+	.hero_button {
+		min-width: 120px;
+		padding: 10px 24px;
+		font-size: 18px;
+	}
+
+	// Løfter scroll-ikonet fra nederste kant.
+	.hero_scroll {
+		bottom: 8px;
+	}
+}
+/* -------------- HERO -------------- */
 
 
 
