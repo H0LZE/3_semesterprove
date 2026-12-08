@@ -32,6 +32,221 @@ $custom-colors: (
 
 $theme-colors: map-merge($theme-colors, $custom-colors);
 
+// Bootstrap maps og mixins skal være tilgængelige før komponenter og custom styling.
+@import "../node_modules/bootstrap/scss/maps";
+@import "../node_modules/bootstrap/scss/mixins";
+
 @import "bootstrapComponents";
 
 // 5. Du kan lave styling her...
+
+
+
+
+
+
+//----- Footer -----\\
+.footer {
+	position: relative;
+}
+
+//----- FOOTER INDHOLD -----\\
+.footer_content {
+	position: relative;
+	max-width: none;
+	min-height: 240px;
+	padding: 24px 12px 40px;
+	overflow: hidden;
+}
+
+.footer_contact,
+.footer_tider {
+	position: relative;
+	z-index: 1;
+}
+
+//----- FOOTER OVERSKRIFT -----\\
+.footer_overskrift {
+	font-family: "Dosis", sans-serif;
+	font-size: 26px;
+	line-height: 1;
+	font-weight: 600;
+}
+
+//----- FOOTER UNDERRUBRIK -----\\
+.footer_underrubrik {
+	font-family: "Onest", sans-serif;
+	font-size: 15px;
+	font-weight: 480;
+
+}
+//----- FOOTER ADRESSE -----\\
+.footer_address {
+	font-size: 12px;
+	font-style: normal;
+}
+
+//----- FOOTER TELEFON NR. -----\\
+.footer_nummer {
+	font-size: 11px;
+	font-weight: 700;
+}
+
+//----- FOOTER SOME ICONS -----\\
+.footer_social-link {
+	width: 38px;
+	height: 38px;
+	font-size: 35px;
+	transition: filter 150ms ease;
+	color: #34241D;
+
+	&:hover,
+	&:focus-visible {
+		filter: brightness(0.85);
+	}
+}
+
+//----- FOOTER ÅBNINGSTIDER -----\\
+.footer_tider-row {
+	font-size: 11px;
+}
+
+//----- FOOTER COOKIE -----\\
+.footer_cookie {
+	position: absolute;
+	right: -8px;
+	bottom: -20px;
+	width: 190px;
+	height: auto;
+	z-index: 0;
+	pointer-events: none;
+}
+
+@include media-breakpoint-up(sm) {
+	.footer_content {
+		min-height: 304px;
+		padding: 32px 24px 60px;
+	}
+
+	//----- FOOTER OVERSKRIFT -----\\
+	.footer_overskrift {
+		font-size: 32px;
+	}
+
+	//----- FOOTER UNDERRUBRIK -----\\
+	.footer_underrubrik {
+		font-size: 18px;
+	}
+
+	//----- FOOTER ADRESSE -----\\
+	.footer_address {
+		font-size: 14px;
+	}
+
+	//----- FOOTER TELEFON NR. -----\\
+	.footer_nummer {
+		font-size: 13px;
+	}
+
+	//----- FOOTER SOME ICONS -----\\
+	.footer_social-link {
+		width: 50px;
+		height: 50px;
+		font-size: 50px;
+	}
+
+	//----- FOOTER ÅBNINGSTIDER -----\\
+	.footer_tider-row {
+		font-size: 14px;
+	}
+
+	//----- FOOTER COOKIE -----\\
+	.footer_cookie {
+		right: -24px;
+		bottom: -48px;
+		width: 280px;
+	}
+}
+
+
+@include media-breakpoint-up(md) {
+
+	//----- FOOTER OVERSKRIFT -----\\
+	.footer_overskrift {
+		font-size: 40px;
+	}
+
+	//----- FOOTER UNDERRUBRIK -----\\
+	.footer_underrubrik {
+		font-size: 22px;
+	}
+
+	//----- FOOTER ADRESSE -----\\
+	.footer_address {
+		font-size: 16px;
+	}
+
+	//----- FOOTER SOME ICONS -----\\
+	.footer_social-link {
+		width: 55px;
+		height: 55px;
+		font-size: 55px;
+	}
+
+	//----- FOOTER ÅBNINGSTIDER -----\\
+	.footer_tider-row {
+		font-size: 16px;
+	}
+
+	//----- FOOTER INDHOLD -----\\
+	.footer_content {
+		min-height: 304px;
+		padding: 32px 32px 90px;
+	}
+
+	//----- FOOTER COOKIE -----\\
+	.footer_cookie {
+		width: 350px;
+	}
+
+
+}
+
+@include media-breakpoint-up(lg) {
+	.footer_content {
+		min-height: 304px;
+		padding: 32px 24px 90px;
+	}
+
+	//----- FOOTER OVERSKRIFT -----\\
+	.footer_overskrift {
+		font-size: 44px;
+	}
+
+	//----- FOOTER UNDERRUBRIK -----\\
+	.footer_underrubrik {
+		font-size: 26px;
+	}
+
+	//----- FOOTER TELEFON NR. -----\\
+	.footer_nummer {
+		font-size: 15px;
+	}
+
+	//----- FOOTER SOME ICONS -----\\
+	.footer_social-link {
+		width: 60px;
+		height: 60px;
+		font-size: 60px;
+	}
+
+	//----- FOOTER ÅBNINGSTIDER -----\\
+	.footer_tider-row {
+		font-size: 18px;
+	}
+
+	//----- FOOTER COOKIE -----\\
+	.footer_cookie {
+		width: 436px;
+	}
+}
