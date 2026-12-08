@@ -1,3 +1,4 @@
+/* ------- BOOTSTRAP ------- */
 // 1. Include functions first (so you can manipulate colors, SVGs, calc, etc)
 @import "../node_modules/bootstrap/scss/functions";
 
@@ -33,8 +34,8 @@ $custom-colors: (
 $theme-colors: map-merge($theme-colors, $custom-colors);
 
 @import "bootstrapComponents";
+/* ------- BOOTSTRAP ------- */
 
-// 5. Du kan lave styling her...
 
 /* ------- NAVBAR ------- */
 // Højde og container.
@@ -119,3 +120,4 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 		translate: 0 -50%;
 	}
 }
+/* ------- NAVBAR ------- */
