@@ -1,1 +1,45 @@
-.footer{position:relative}.footer_content{position:relative;max-width:none;min-height:240px;padding:24px 12px 40px;overflow:hidden}.footer_contact,.footer_tider{position:relative;z-index:1}.footer_overskrift{font-family:"Dosis",sans-serif;font-size:26px;line-height:1;font-weight:600}.footer_underrubrik{font-family:"Onest",sans-serif;font-size:15px;font-weight:480}.footer_address{font-size:12px;font-style:normal}.footer_nummer{font-size:11px;font-weight:700}.footer_social-link{width:38px;height:38px;font-size:35px;transition:filter 150ms ease;color:#34241d}.footer_social-link:hover,.footer_social-link:focus-visible{filter:brightness(0.85)}.footer_tider-row{font-size:11px}.footer_cookie{position:absolute;right:-8px;bottom:-20px;width:190px;height:auto;z-index:0;pointer-events:none}@media(min-width: 576px){.footer_content{min-height:304px;padding:32px 24px 60px}.footer_overskrift{font-size:32px}.footer_underrubrik{font-size:18px}.footer_address{font-size:14px}.footer_nummer{font-size:13px}.footer_social-link{width:50px;height:50px;font-size:50px}.footer_tider-row{font-size:14px}.footer_cookie{right:-24px;bottom:-48px;width:280px}}@media(min-width: 768px){.footer_overskrift{font-size:40px}.footer_underrubrik{font-size:22px}.footer_address{font-size:16px}.footer_social-link{width:55px;height:55px;font-size:55px}.footer_tider-row{font-size:16px}.footer_content{min-height:304px;padding:32px 32px 90px}.footer_cookie{width:350px}}@media(min-width: 992px){.footer_content{min-height:304px;padding:32px 24px 90px}.footer_overskrift{font-size:44px}.footer_underrubrik{font-size:26px}.footer_nummer{font-size:15px}.footer_social-link{width:60px;height:60px;font-size:60px}.footer_tider-row{font-size:18px}.footer_cookie{width:436px}}/*# sourceMappingURL=styles.css.map */
+/* Error: Undefined mixin.
+ *     ,
+ * 99  | / @include media-breakpoint-up(lg) {
+ * 100 | |     .navbar_root {
+ * 101 | |         min-height: 120px;
+ * 102 | |     }
+ * 103 | | 
+ * 104 | |     .navbar_container {
+ * 105 | |         min-height: 96px;
+ * 106 | |     }
+ * 107 | | 
+ * 108 | |     .navbar_brand {
+ * 109 | |         position: absolute;
+ * 110 | |         top: 50%;
+ * 111 | |         left: 50%;
+ * 112 | |         z-index: 1046;
+ * 113 | |         transform: translate(-50%, -50%);
+ * 114 | |     }
+ * 115 | | 
+ * 116 | |     .navbar_logo {
+ * 117 | |         height: 64px;
+ * 118 | |     }
+ * 119 | | 
+ * 120 | |     .navbar_menu.offcanvas-lg {
+ * 121 | |         position: absolute;
+ * 122 | |         top: 50%;
+ * 123 | |         right: 0;
+ * 124 | |         bottom: auto;
+ * 125 | |         left: 0;
+ * 126 | |         translate: 0 -50%;
+ * 127 | |     }
+ * 128 | \ }
+ *     '
+ *   css/styles.scss 99:1  root stylesheet */
+
+body::before {
+  font-family: "Source Code Pro", "SF Mono", Monaco, Inconsolata, "Fira Mono",
+      "Droid Sans Mono", monospace, monospace;
+  white-space: pre;
+  display: block;
+  padding: 1em;
+  margin-bottom: 1em;
+  border-bottom: 2px solid black;
+  content: "Error: Undefined mixin.\a     \2577 \a 99  \2502  \250c  @include media-breakpoint-up(lg) {\a 100 \2502  \2502      .navbar_root {\a 101 \2502  \2502          min-height: 120px;\a 102 \2502  \2502      }\a 103 \2502  \2502  \a 104 \2502  \2502      .navbar_container {\a 105 \2502  \2502          min-height: 96px;\a 106 \2502  \2502      }\a 107 \2502  \2502  \a 108 \2502  \2502      .navbar_brand {\a 109 \2502  \2502          position: absolute;\a 110 \2502  \2502          top: 50%;\a 111 \2502  \2502          left: 50%;\a 112 \2502  \2502          z-index: 1046;\a 113 \2502  \2502          transform: translate(-50%, -50%);\a 114 \2502  \2502      }\a 115 \2502  \2502  \a 116 \2502  \2502      .navbar_logo {\a 117 \2502  \2502          height: 64px;\a 118 \2502  \2502      }\a 119 \2502  \2502  \a 120 \2502  \2502      .navbar_menu.offcanvas-lg {\a 121 \2502  \2502          position: absolute;\a 122 \2502  \2502          top: 50%;\a 123 \2502  \2502          right: 0;\a 124 \2502  \2502          bottom: auto;\a 125 \2502  \2502          left: 0;\a 126 \2502  \2502          translate: 0 -50%;\a 127 \2502  \2502      }\a 128 \2502  \2514  }\a     \2575 \a   css/styles.scss 99:1  root stylesheet";
+}

@@ -32,6 +32,10 @@ $custom-colors: (
 
 $theme-colors: map-merge($theme-colors, $custom-colors);
 
+// Bootstrap maps og mixins skal være tilgængelige før komponenter og custom styling.
+@import "../node_modules/bootstrap/scss/maps";
+@import "../node_modules/bootstrap/scss/mixins";
+
 @import "bootstrapComponents";
 /* ------- BOOTSTRAP ------- */
 
