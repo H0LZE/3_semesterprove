@@ -11,6 +11,27 @@ Dette repository indeholder projektets kildekode, assets og tilhørende dokument
 - Kør relevante eksisterende kontroller, når de er tilgængelige, og rapportér præcist, hvad der blev og ikke blev kørt. Se [workflow-and-quality.md](docs/agent-guides/workflow-and-quality.md).
 - Indarbejd ikke hemmeligheder, adgangskoder eller API-nøgler i kode, logs eller dokumentation. Se [dependencies-and-security.md](docs/agent-guides/dependencies-and-security.md).
 
+## Beskyttede filer og mapper
+
+Følgende filer og mapper er beskyttede og må aldrig ændres uden min udtrykkelige tilladelse:
+
+- `_bootstrapComponents/`
+- `styles.css`
+- `styles.css.map`
+
+Det betyder blandt andet:
+
+- Du må ikke redigere, overskrive, slette, omdøbe, flytte eller formatere indholdet i de beskyttede filer og mapper.
+- Du må ikke foretage automatiske ændringer i dem som en del af andre opgaver.
+- Du må ikke forsøge at omgå disse begrænsninger gennem automatiserede værktøjer eller scripts.
+
+### Regler for styling
+
+- Alle ændringer og tilføjelser til projektets styling skal foretages i `styles.scss`.
+- Du må ikke skrive eller tilføje styling direkte i `styles.css` eller andre CSS-filer.
+- `styles.css` og `styles.css.map` må ikke redigeres manuelt eller genereres/overskrives som en del af din arbejdsproces.
+- Bevar projektets eksisterende SCSS-struktur og styling. Foretag kun de ændringer, der er nødvendige for den aktuelle opgave.
+
 ## Detaljerede guides
 
 Læs kun de guides, der passer til opgaven:

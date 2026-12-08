@@ -1,4 +1,12 @@
-.idea
-node_modules
+# PhpStorm
+.idea/
+
+# Node
+node_modules/
+
+# Generated CSS
 css/*.css
 css/*.css.map
+
+# Bootstrap components
+css/_bootstrapComponents.scss
