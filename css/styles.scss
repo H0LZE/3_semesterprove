@@ -32,13 +32,101 @@ $custom-colors: (
 
 $theme-colors: map-merge($theme-colors, $custom-colors);
 
-// Bootstrap maps og mixins skal være tilgængelige før komponenter og custom styling.
-@import "../node_modules/bootstrap/scss/maps";
-@import "../node_modules/bootstrap/scss/mixins";
-
 @import "bootstrapComponents";
+/* ------- BOOTSTRAP ------- */
 
-// 5. Du kan lave styling her...
+
+/* ------- NAVBAR ------- */
+// Højde og container.
+.navbar_root {
+	min-height: 96px;
+}
+
+.navbar_container {
+	min-height: 80px;
+}
+
+// Logoets størrelse og farve.
+.navbar_logo {
+	height: 48px;
+	fill: currentColor;
+}
+
+// Mobilmenuens ikon.
+.navbar_toggler {
+	width: 48px;
+	height: 48px;
+}
+
+.navbar_toggler-icon {
+	width: 32px;
+	height: 24px;
+	background-image: none;
+}
+
+.navbar_toggler-icon span {
+	height: 4px;
+}
+
+// Mobilmenuens bredde.
+.navbar_menu {
+	--bs-offcanvas-width: 280px;
+}
+
+// Menulinks og logoets hoverfarve.
+.navbar_link {
+	font-family: "Onest", sans-serif;
+}
+
+.navbar_link:hover,
+.navbar_link:focus-visible {
+	color: var(--bs-cta) !important;
+}
+
+// Markerer det aktuelle menupunkt på undersider.
+.navbar_link[aria-current="page"] {
+	color: var(--bs-cta) !important;
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+
+.navbar_brand:hover .navbar_logo,
+.navbar_brand:focus-visible .navbar_logo {
+	color: var(--bs-cta) !important;
+}
+
+// Logo og menu på større skærme.
+@include media-breakpoint-up(lg) {
+	.navbar_root {
+		min-height: 120px;
+	}
+
+	.navbar_container {
+		min-height: 96px;
+	}
+
+	.navbar_brand {
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		z-index: 1046;
+		transform: translate(-50%, -50%);
+	}
+
+	.navbar_logo {
+		height: 64px;
+	}
+
+	.navbar_menu.offcanvas-lg {
+		position: absolute;
+		top: 50%;
+		right: 0;
+		bottom: auto;
+		left: 0;
+		translate: 0 -50%;
+	}
+}
+/* ------- NAVBAR ------- */
 
 
 
