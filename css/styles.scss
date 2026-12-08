@@ -84,6 +84,13 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	color: var(--bs-cta) !important;
 }
 
+// Markerer det aktuelle menupunkt på undersider.
+.navbar_link[aria-current="page"] {
+	color: var(--bs-cta) !important;
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+
 .navbar_brand:hover .navbar_logo,
 .navbar_brand:focus-visible .navbar_logo {
 	color: var(--bs-cta) !important;
