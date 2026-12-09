@@ -261,7 +261,7 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	// Placerer indholdet over billedets frie højre side.
 	.hero_content {
 		top: 34%;
-		right: 8%;
+		right: 10%;
 		width: 40%;
 	}
 
@@ -292,6 +292,13 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	// Løfter scroll-ikonet fra nederste kant.
 	.hero_scroll {
 		bottom: 8px;
+	}
+}
+
+// Tilpasser heroens højre kant til KAF HUSET-indholdet på meget brede skærme.
+@include media-breakpoint-up(xxxl) {
+	.hero_content {
+		right: calc((80% - 1200px) / 2);
 	}
 }
 /* -------------- HERO -------------- */
