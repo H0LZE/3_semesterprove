@@ -18,6 +18,9 @@ $link-decoration: none;
 $black: #111318;
 $white: #F2EBDD;
 $cta: #F9B9C3;
+$morkebrun: #34241D;
+$brun: #724D33;
+$sand: #AD896B;
 
 // 3. Include remainder of required Bootstrap stylesheets
 @import "../node_modules/bootstrap/scss/variables";
@@ -470,6 +473,265 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 }
 /* -------------- KAF HUSET INTRO -------------- */
 
+
+/* -------------- MÅNEDENS FAVORITTER -------------- */
+// Sektionens baggrundsfarve og afstand.
+.monthly {
+	padding: 55px 0 42px;
+	background: $white;
+}
+
+// Dekorativt baggrundsbillede bag indholdet.
+.monthly::before {
+	position: absolute;
+	inset: 0;
+	background: url("../assets/img/gfx/bg/coffee-splatter.png") center / cover no-repeat;
+	content: "";
+	opacity: 0.11;
+	pointer-events: none;
+}
+
+// Mobil-carouselens bredde og placering.
+.monthly_mobile {
+	width: calc(100% + 16px);
+	max-width: 638px;
+	left: 50%;
+	margin: 0;
+	transform: translateX(-50%);
+	touch-action: pan-y;
+}
+
+// Kortspor og glidende overgang mellem kortene.
+.monthly_track {
+	width: calc(100% - 32px);
+	margin: 0 auto;
+	column-gap: 32px;
+	transition: transform 420ms ease;
+}
+
+// Fælles kortfarver, gradient og grundlayout.
+.monthly_card {
+	flex: 0 0 100%;
+	min-height: clamp(224px, 37.2vw, 268px);
+	padding: 24px 12px 24px 9%;
+	border-radius: 24px;
+	background: linear-gradient(149deg, #AD896B 50%, #47382C 100%);
+	color: $white;
+	box-shadow: 0 5px 8px rgba($black, 0.28);
+}
+
+// Holder kortets tekst over produktbilledet.
+.monthly_card-copy {
+	position: relative;
+	z-index: 1;
+	width: 58%;
+	font-family: "Onest", sans-serif;
+}
+
+// Kortets overskrift.
+.monthly_card-title {
+	margin: 0 0 4px;
+	font-family: "Dosis", sans-serif;
+	font-size: clamp(17px, 4.2vw, 24px);
+	font-weight: 600;
+	line-height: 1.05;
+}
+
+// Kortets beskrivelse.
+.monthly_card-copy p {
+	margin: 0;
+	font-size: clamp(12px, 2.8vw, 16px);
+	line-height: 1.55;
+}
+
+// Link til mere information om favoritten.
+.monthly_card-copy a {
+	display: inline-block;
+	margin-top: 20px;
+	color: inherit;
+	font-size: clamp(11px, 2.6vw, 14px);
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+// Beskæring og placering af produktbillederne.
+.monthly_card-product {
+	position: absolute;
+	right: -40%;
+	top: 30%;
+	bottom: clamp(-72px, calc(251px - 45vw), -17px);
+	width: 80%;
+	height: auto;
+	clip-path: inset(0 44% 0 0);
+}
+
+// Særskilt placering af kaffebilledet.
+.monthly_card-product--coffee {
+	right: -3%;
+	top: 29%;
+	bottom: auto;
+	width: 38%;
+	clip-path: none;
+}
+
+// Placering af carouselens indikatorer.
+.monthly_dots {
+	display: flex;
+	justify-content: center;
+	gap: 8px;
+	margin-top: 20px;
+}
+
+// Indikatorernes grundudseende.
+.monthly_dot {
+	width: 12px;
+	height: 12px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: rgba($morkebrun, 0.48);
+}
+
+// Fremhæver indikatoren for det aktive kort.
+.monthly_dot.is-active {
+	background: $morkebrun;
+}
+
+@include media-breakpoint-up(sm) {
+	// Udvider carouselens bredde på større telefoner.
+	.monthly_mobile {
+		width: calc(100% + 32px);
+	}
+}
+
+@include media-breakpoint-up(lg) {
+	// Desktopsektionen viser begge favoritter uden carousel.
+	.monthly {
+		padding: 24px 5.5% 30px;
+	}
+
+	.monthly_desktop {
+		gap: clamp(6px, 1vw, 18px);
+		max-width: 1200px;
+		margin: 0 auto;
+	}
+
+	// Højde på desktopkortene.
+	.monthly_feature {
+		min-height: 300px;
+	}
+
+	// Rækkefølge på billeder og tekst i hvert kort.
+	.monthly_feature--favorite .monthly_product,
+	.monthly_feature--cookie .monthly_product {
+		order: 0;
+	}
+
+	.monthly_feature--favorite .monthly_copy {
+		order: 1;
+	}
+
+	.monthly_feature--cookie .monthly_copy {
+		order: 0;
+	}
+
+	.monthly_feature--cookie .monthly_product {
+		order: 1;
+	}
+
+	// Billedstørrelse og typografi i desktoplayoutet.
+	.monthly_product {
+		width: 42%;
+		height: 300px;
+		object-fit: contain;
+	}
+
+	.monthly_product--coffee {
+		width: 38%;
+	}
+
+	.monthly_product--cookie {
+		width: 46%;
+	}
+
+	// Bredde og placering af desktopteksten.
+	.monthly_copy {
+		width: 52%;
+		padding: 0 2%;
+		color: $morkebrun;
+		font-family: "Onest", sans-serif;
+	}
+
+	// Typografi for desktopoverskrifter, tekst og links.
+	.monthly_title {
+		margin: 0 0 4px;
+		font-family: "Dosis", sans-serif;
+		font-size: clamp(42px, 4.7vw, 48px);
+		font-weight: 600;
+		line-height: 1;
+	}
+
+	.monthly_copy p {
+		margin: 0 0 20px;
+		font-size: 13px;
+		line-height: 1.55;
+	}
+
+	.monthly_link {
+		color: inherit;
+		font-size: 10px;
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+}
+
+@include media-breakpoint-up(xl) {
+	// Tilpasser afstand og indhold til brede skærme.
+	.monthly {
+		padding-right: 8%;
+		padding-left: 8%;
+	}
+
+	.monthly_feature {
+		min-height: 310px;
+	}
+
+	.monthly_product {
+		height: 320px;
+	}
+
+	.monthly_title {
+		font-size: 52px;
+	}
+
+	.monthly_copy p {
+		font-size: 14px;
+	}
+}
+
+@include media-breakpoint-up(xxl) {
+	// Skalerer desktopkortene på ekstra brede skærme.
+	.monthly_desktop {
+		max-width: 1480px;
+	}
+
+	.monthly_feature {
+		min-height: clamp(340px, 24vw, 420px);
+	}
+
+	.monthly_product {
+		height: clamp(340px, 24vw, 420px);
+	}
+
+	.monthly_title {
+		font-size: clamp(52px, 4vw, 68px);
+	}
+
+	.monthly_copy p {
+		font-size: clamp(14px, 1vw, 18px);
+	}
+}
+/* -------------- MÅNEDENS FAVORITTER -------------- */
 
 
 //----- Footer -----\\
