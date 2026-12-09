@@ -28,6 +28,7 @@ $custom-colors: (
 				"morkebrun": #34241D,
 				"brun": #724D33,
 				"sand": #AD896B,
+				"cta": #F9B9C3,
 );
 
 $theme-colors: map-merge($theme-colors, $custom-colors);
@@ -152,11 +153,11 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	//Gradient lavet med: https://cssgradient.io
 	background:
 		linear-gradient(180deg, rgba($black, 0) 65%, rgba($black, 0.62) 100%) center / cover no-repeat,
-		url("../assets/img/hero/hero_02.png") center / cover no-repeat;
+		url("../assets/img/gfx/bg/hero_2.png") center / cover no-repeat;
 	filter: blur(2px);
 }
 
-// Placerer hero-indholdet over baggrunden.
+// Placerer bg-indholdet over baggrunden.
 .hero_content {
 	top: 37%;
 	right: 1.5rem;
@@ -253,7 +254,7 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 		//Gradient lavet med: https://cssgradient.io
 		background:
 			linear-gradient(180deg, rgba($black, 0) 65%, rgba($black, 0.62) 100%) center / cover no-repeat,
-			url("../assets/img/hero/hero_1.png") center / cover no-repeat;
+			url("../assets/img/gfx/bg/hero_1.png") center / cover no-repeat;
 	}
 
 	// Placerer indholdet over billedets frie højre side.
