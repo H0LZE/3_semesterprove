@@ -706,6 +706,336 @@ body.menu-body::before {
 	mask-image: radial-gradient(ellipse 115% 100% at 0% 0%, #000 0%, rgba(0, 0, 0, 0.82) 48%, transparent 100%);
 }
 
+/* -------------- ABOUT -------------- */
+.about-body {
+	background: $white;
+}
+
+.about-page {
+	position: relative;
+	isolation: isolate;
+	color: map-get($custom-colors, "morkebrun");
+	font-family: "Onest", sans-serif;
+}
+
+.about-story {
+	position: relative;
+	padding: 36px 0 52px;
+}
+
+.about-story::before {
+	position: absolute;
+	top: -96px;
+	left: 0;
+	z-index: -1;
+	width: 55%;
+	height: 470px;
+	background: url("../assets/img/gfx/bg/coffee-splatter.png") left top / auto 100% no-repeat;
+	content: "";
+	opacity: 0.11;
+	-webkit-mask-image: radial-gradient(ellipse 75% 100% at 0% 0%, #000 0%, rgba(0, 0, 0, 0.72) 50%, transparent 100%);
+	mask-image: radial-gradient(ellipse 75% 100% at 0% 0%, #000 0%, rgba(0, 0, 0, 0.72) 50%, transparent 100%);
+}
+
+.about-story::after {
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	z-index: -1;
+	width: 52%;
+	height: 440px;
+	background: url("../assets/img/gfx/bg/coffee-splatter.png") right bottom / auto 100% no-repeat;
+	content: "";
+	opacity: 0.11;
+	-webkit-mask-image: radial-gradient(ellipse 100% 100% at 100% 100%, #000 0%, rgba(0, 0, 0, 0.72) 48%, transparent 100%);
+	mask-image: radial-gradient(ellipse 100% 100% at 100% 100%, #000 0%, rgba(0, 0, 0, 0.72) 48%, transparent 100%);
+}
+
+.about-container {
+	max-width: 1200px;
+}
+
+.about-row {
+	row-gap: 26px;
+}
+
+.about-copy {
+	position: relative;
+	z-index: 1;
+}
+
+.about-title {
+	margin: 0 0 8px;
+	font-family: "Dosis", sans-serif;
+	font-size: 40px;
+	font-weight: 600;
+	line-height: 1;
+}
+
+.about-copy p {
+	margin: 0;
+	font-size: 14px;
+	line-height: 1.65;
+}
+
+.about-est {
+	display: inline-block;
+	margin-top: 16px;
+	font-size: 11px;
+	font-weight: 700;
+}
+
+.about-signature {
+	display: block;
+	width: fit-content;
+	margin: 0 10% 0 auto;
+	color: $cta;
+	font-family: "Pacifico", cursive;
+	font-size: 36px;
+	line-height: 1.2;
+	transform: rotate(-8deg);
+}
+
+.about-polaroid--clara,
+.about-polaroid--farm {
+	flex: none;
+	width: 100%;
+	min-height: 0;
+	margin: 12px auto 28px;
+	padding: 7px 7px 10px;
+	background: #F8EFD9;
+	filter: drop-shadow(6px 8px 8px rgba($black, 0.28));
+	transform: rotate(2deg);
+}
+
+.about-polaroid--farm {
+	transform: rotate(-4deg);
+}
+
+.about-polaroid--clara::before,
+.about-polaroid--farm::before {
+	position: absolute;
+	top: -10px;
+	left: 50%;
+	z-index: 1;
+	width: 70px;
+	height: 16px;
+	background: rgba(#C9A184, 0.72);
+	box-shadow: 0 1px 2px rgba($black, 0.12);
+	content: "";
+	transform: translateX(-50%) rotate(-5deg);
+}
+
+.about-polaroid--clara .kaf-intro_portrait {
+	width: 100%;
+	height: 240px;
+	object-fit: cover;
+	object-position: center 42%;
+}
+
+.about-polaroid--farm .kaf-intro_portrait {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	transform: rotate(-5deg) scale(1.14);
+}
+
+.about-polaroid_photo {
+	min-height: 0;
+	flex: 1 1 auto;
+	overflow: hidden;
+}
+
+.about-farm {
+	margin-top: 28px;
+}
+
+.about-farm_copy {
+	padding-top: 0;
+}
+
+.about-link {
+	display: inline-block;
+	margin-top: 10px;
+	color: inherit;
+	font-size: 11px;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.about-house {
+	position: relative;
+	z-index: 0;
+	padding: 32px 0 46px;
+}
+
+.about-house_title {
+	margin: 0 0 20px;
+	color: $white;
+	font-family: "Dosis", sans-serif;
+	font-size: 34px;
+	font-weight: 600;
+	line-height: 1;
+}
+
+.about-carousel {
+	max-width: 1020px;
+	margin: 0 auto;
+	padding-bottom: 20px;
+}
+
+.about-carousel .carousel-inner {
+	background: #e8e8e8;
+}
+
+.about-carousel .carousel-item img {
+	width: 100%;
+	height: auto;
+	aspect-ratio: 2 / 1;
+	object-fit: cover;
+}
+
+.about-carousel .carousel-indicators {
+	bottom: -4px;
+	margin-bottom: 0;
+}
+
+.about-carousel .carousel-indicators [data-bs-target] {
+	width: 8px;
+	height: 8px;
+	margin-right: 3px;
+	margin-left: 3px;
+	border: 0;
+	border-radius: 50%;
+}
+
+.about-beans {
+	position: absolute;
+	bottom: -46px;
+	right: 3%;
+	z-index: 2;
+	width: 190px;
+	height: 180px;
+	pointer-events: none;
+}
+
+.about-bean {
+	position: absolute;
+	width: 94px;
+	height: auto;
+}
+
+.about-bean--one {
+	top: 0;
+	right: 3px;
+	transform: rotate(17deg);
+}
+
+.about-bean--two {
+	top: 34px;
+	left: 25px;
+	width: 82px;
+	transform: rotate(-28deg);
+}
+
+.about-bean--three {
+	top: 68px;
+	right: 0;
+	width: 82px;
+	transform: rotate(12deg);
+}
+
+@include media-breakpoint-up(lg) {
+	.about-story {
+		padding: 28px 0 44px;
+	}
+
+	.about-row {
+		min-height: 300px;
+		row-gap: 0;
+	}
+
+	.about-title {
+		font-size: 44px;
+	}
+
+	.about-copy p {
+		font-size: 13px;
+		line-height: 1.7;
+	}
+
+	.about-signature {
+		margin-right: 5%;
+		font-size: 42px;
+	}
+
+	.about-polaroid--clara,
+	.about-polaroid--farm {
+		aspect-ratio: 1.28;
+		margin: 14px 0 26px;
+		padding: 8px 8px 14px;
+	}
+
+	.about-polaroid--clara .kaf-intro_portrait,
+	.about-polaroid--farm .kaf-intro_portrait {
+		min-height: 0;
+		height: auto;
+		flex: 1 1 auto;
+	}
+
+	.about-polaroid--clara::before,
+	.about-polaroid--farm::before {
+		top: -14px;
+		width: 90px;
+		height: 20px;
+	}
+
+	.about-story::before {
+		top: -120px;
+	}
+
+	.about-farm {
+		margin-top: 6px;
+	}
+
+	.about-house {
+		padding: 32px 0 48px;
+	}
+
+	.about-house_title {
+		margin-bottom: 24px;
+		font-size: 36px;
+	}
+
+	.about-beans {
+		bottom: -52px;
+		right: 5%;
+		width: 225px;
+		height: 210px;
+	}
+
+	.about-bean {
+		width: 112px;
+	}
+
+	.about-bean--two {
+		top: 40px;
+		left: 30px;
+		width: 96px;
+	}
+
+	.about-bean--three {
+		top: 80px;
+		width: 96px;
+	}
+
+	.about-story::after {
+		width: 62%;
+		height: 520px;
+	}
+}
+/* -------------- ABOUT -------------- */
+
 //----- MENUKORT OVERSKRIFT -----\\
 .menu-title {
 	font-size: 36px;
@@ -803,7 +1133,6 @@ body.menu-body::before {
 		scroll-margin-top: 25px;
 	}
 
-
 	.menu-category_title {
 		font-size: 24px;
 	}
@@ -842,7 +1171,6 @@ body.menu-body::before {
 		padding: 4px 14px;
 		font-size: 14px;
 	}
-
 
 	.menu-category_title {
 		font-size: 26px;
@@ -883,7 +1211,6 @@ body.menu-body::before {
 		padding: 4px 14px;
 		font-size: 15px;
 	}
-
 
 	.menu-category_title {
 		font-size: 28px;
