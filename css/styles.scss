@@ -17,6 +17,7 @@ $grid-breakpoints: (
 $link-decoration: none;
 $black: #111318;
 $white: #F2EBDD;
+$cta: #F9B9C3;
 
 // 3. Include remainder of required Bootstrap stylesheets
 @import "../node_modules/bootstrap/scss/variables";
@@ -27,8 +28,6 @@ $custom-colors: (
 				"morkebrun": #34241D,
 				"brun": #724D33,
 				"sand": #AD896B,
-
-				"cta": #F9B9C3,
 );
 
 $theme-colors: map-merge($theme-colors, $custom-colors);
@@ -81,19 +80,19 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 
 .navbar_link:hover,
 .navbar_link:focus-visible {
-	color: var(--bs-cta) !important;
+	color: $cta !important;
 }
 
 // Markerer det aktuelle menupunkt på undersider.
 .navbar_link[aria-current="page"] {
-	color: var(--bs-cta) !important;
+	color: $cta !important;
 	text-decoration: underline;
 	text-underline-offset: 4px;
 }
 
 .navbar_brand:hover .navbar_logo,
 .navbar_brand:focus-visible .navbar_logo {
-	color: var(--bs-cta) !important;
+	color: $cta !important;
 }
 
 // Logo og menu på større skærme.
