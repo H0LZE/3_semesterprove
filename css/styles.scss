@@ -182,6 +182,15 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	line-height: 1.55;
 }
 
+// Flugter Hero-tekst og knapper med KAF HUSET-indholdet fra xs til md.
+@include media-breakpoint-between(xs, lg) {
+	.hero_title,
+	.hero_description,
+	.hero_actions {
+		padding-right: clamp(0px, calc(11.5vw - 1.5rem), 100px);
+	}
+}
+
 // Skaber afstand mellem teksten og knapperne.
 .hero_actions {
 	margin-top: 36px;
