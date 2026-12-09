@@ -169,6 +169,7 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	font-family: "Dosis", sans-serif;
 	font-size: 40px;
 	line-height: 1;
+	font-weight: 600;
 }
 
 // Beholder beskrivelsen kompakt og læsbar.
@@ -295,6 +296,172 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 }
 /* -------------- HERO -------------- */
 
+
+/* -------------- KAF HUSET INTRO -------------- */
+// Giver KAF HUSET-sektionen mobilafstand omkring indholdet.
+.kaf-intro {
+	min-height: 350px;
+	padding: 56px 11.5% 64px;
+}
+
+// Holder indholdet samlet og begrænser bredden på store skærme.
+.kaf-intro_content {
+	max-width: 1200px;
+}
+
+// Bruger brødtekst-fonten på introduktion og link.
+.kaf-intro_copy {
+	font-family: "Onest", sans-serif;
+}
+
+// Fremhæver KAF HUSET med samme displayfont som hero-overskriften.
+.kaf-intro_title {
+	margin: 0 0 8px;
+	font-family: "Dosis", sans-serif;
+	font-size: 40px;
+	font-weight: 600;
+	line-height: 1;
+}
+
+// Holder introduktionsteksten kompakt og let at læse.
+.kaf-intro_description,
+.kaf-intro_emphasis {
+	margin: 0;
+	font-size: 15px;
+	line-height: 1.6;
+}
+
+// Gør den afsluttende sætning tydeligere end brødteksten.
+.kaf-intro_emphasis {
+	margin-top: 10px;
+}
+
+// Understreger linket og placerer det under introduktionen.
+.kaf-intro_link {
+	display: block;
+	width: fit-content;
+	margin: 0 0 0 auto;
+	color: inherit;
+	font-size: 10px;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+// Skalerer overskriften på mellemstore skærme.
+@include media-breakpoint-between(sm, lg) {
+	// Tilpasser overskriften til tabletbredden.
+	.kaf-intro_title {
+		font-size: 44px;
+	}
+}
+
+// Tilpasser tekst og Polaroid på større skærme.
+@include media-breakpoint-up(lg) {
+	// Giver sektionen mere højde og justerer dens indre afstande.
+	.kaf-intro {
+		min-height: 380px;
+		padding: 68px 12.25% 75px;
+	}
+
+	// Fordeler tekst og Polaroid i to kolonner.
+	.kaf-intro_content {
+		gap: 60px;
+	}
+
+	// Begrænser tekstkolonnen og sænker den i forhold til Polaroid-billedet.
+	.kaf-intro_copy {
+		width: 48%;
+		padding-top: 30px;
+	}
+
+	// Skalerer overskriften op på desktop.
+	.kaf-intro_title {
+		margin-bottom: 12px;
+		font-size: 75px;
+	}
+
+	// Tilpasser introduktionsteksten til desktoplayoutet.
+	.kaf-intro_description,
+	.kaf-intro_emphasis {
+		font-size: 14px;
+		line-height: 1.5;
+	}
+
+	// Bevarer ekstra afstand før den fremhævede afslutning.
+	.kaf-intro_emphasis {
+		margin-top: 6px;
+	}
+
+	// Placerer linket under introduktionsteksten på desktop.
+	.kaf-intro_link {
+		margin: 34px 0 0;
+		font-size: 12px;
+	}
+
+	// Former Clara-billedet som et roteret Polaroid med skygge.
+	.kaf-intro_polaroid {
+		flex: 0 0 44%;
+		aspect-ratio: 1.28;
+		margin: 16px 0 0;
+		padding: 8px 8px 14px;
+		background: #F8EFD9;
+		color: #4B3024;
+		// Shadow lavet med: https://html-css-js.com/css/generator/box-shadow/
+		filter: drop-shadow(8px 10px 12px rgba($black, 0.28));
+		text-align: center;
+		transform: rotate(-3deg);
+	}
+
+	// Lægger et lille stykke tape midt på Polaroid-billedets overkant.
+	.kaf-intro_polaroid::before {
+		position: absolute;
+		top: -14px;
+		left: 50%;
+		z-index: 1;
+		width: 90px;
+		height: 20px;
+		background: rgba(#C9A184, 0.72);
+		box-shadow: 0 1px 2px rgba($black, 0.12);
+		content: "";
+		transform: translateX(-50%) rotate(-5deg);
+	}
+
+	// Beskærer portrættet, så det fylder Polaroid-rammens billedfelt.
+	.kaf-intro_portrait {
+		min-height: 0;
+		flex: 1 1 auto;
+		object-fit: cover;
+		object-position: center 42%;
+	}
+
+	// Centrerer billedteksten i Polaroid-rammens lyse kant.
+	.kaf-intro_polaroid figcaption {
+		padding-top: 8px;
+		font-family: "Dosis", sans-serif;
+		font-size: 18px;
+		font-weight: 700;
+	}
+}
+
+// Sænker tekstkolonnen på ekstra brede skærme.
+@include media-breakpoint-up(xxl) {
+	// Skaber større afstand mellem tekst og sektionskant.
+	.kaf-intro_copy {
+		padding-top: 70px;
+	}
+}
+
+// Flytter tekst og Polaroid ud til hver sin side på ekstra brede skærme.
+@include media-breakpoint-up(xxxl) {
+	.kaf-intro_copy {
+		transform: translateX(-50px);
+	}
+
+	.kaf-intro_polaroid {
+		transform: translateX(50px) rotate(-3deg);
+	}
+}
+/* -------------- KAF HUSET INTRO -------------- */
 
 
 
