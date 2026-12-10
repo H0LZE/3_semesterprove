@@ -319,7 +319,7 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 /* -------------- KAF HUSET INTRO -------------- */
 // Giver KAF HUSET-sektionen mobilafstand omkring indholdet.
 .kaf-intro {
-	min-height: 350px;
+	min-height: 150px;
 	padding: 56px 11.5% 64px;
 }
 
@@ -466,7 +466,7 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 @include media-breakpoint-up(xxl) {
 	// Skaber større afstand mellem tekst og sektionskant.
 	.kaf-intro_copy {
-		padding-top: 70px;
+		padding-top: 120px;
 	}
 }
 
@@ -480,16 +480,59 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 		transform: translateX(50px) rotate(-3deg);
 	}
 }
+
+// Giver plads under indholdet til dividerens grafik på alle skærmstørrelser.
+.kaf-intro {
+	padding-bottom: clamp(70px, 13vw, 220px);
+}
 /* -------------- KAF HUSET INTRO -------------- */
 
 
-/* -------------- MÅNEDENS FAVORITTER -------------- */
-// Sektionens baggrundsfarve og afstand.
+/* -------------- MENUKORT DIVIDER -------------- */
+// Skaber afstand over favoritterne til dividerens grafik.
 .monthly {
-	padding: 55px 0 42px;
-	background: $white;
+	padding: clamp(70px, 13vw, 220px) 0 42px;
 }
 
+// Tilpasser knappen til dividerens visuelle stil.
+.menu-divider_link {
+	padding: 5px 20px;
+	font-family: "Dosis", sans-serif;
+	font-size: 15px;
+	font-weight: 600;
+	transition: transform 160ms ease, filter 160ms ease;
+	transform: translate(-50%, -50%);
+}
+
+// Løfter knappen ved hover og tastaturfokus.
+.menu-divider_link:hover,
+.menu-divider_link:focus-visible {
+	filter: drop-shadow(0 4px 10px rgba($black, 0.18)) brightness(0.96);
+	transform: translate(-50%, calc(-50% - 2px));
+}
+
+// Fører knappen tilbage ved klik.
+.menu-divider_link:active {
+	transform: translate(-50%, -50%);
+}
+
+@include media-breakpoint-up(lg) {
+	.menu-divider_link {
+		padding: 10px 24px;
+		font-size: 24px;
+	}
+}
+
+// Afgrænser kaffebønnegrafikken på ekstra brede skærme.
+@include media-breakpoint-up(xxl) {
+	.menu-divider_beans {
+		max-width: 1400px;
+	}
+}
+/* -------------- MENUKORT DIVIDER -------------- */
+
+
+/* -------------- MÅNEDENS FAVORITTER -------------- */
 // Dekorativt baggrundsbillede bag indholdet.
 .monthly::before {
 	position: absolute;
@@ -616,7 +659,9 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 @include media-breakpoint-up(lg) {
 	// Desktopsektionen viser begge favoritter uden carousel.
 	.monthly {
-		padding: 24px 5.5% 30px;
+		padding-right: 5.5%;
+		padding-bottom: 30px;
+		padding-left: 5.5%;
 	}
 
 	.monthly_desktop {

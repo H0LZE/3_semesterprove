@@ -111,7 +111,7 @@
 
 
 	<!-- KAF HUSET SEKTION -->
-	<section class="kaf-intro position-relative bg-brun text-white" aria-labelledby="kaf-intro-title">
+	<section class="kaf-intro position-relative z-0 bg-brun text-white" aria-labelledby="kaf-intro-title">
 
 		<!-- KAF HUSET indhold -->
 		<div class="kaf-intro_content mx-auto d-lg-flex align-items-lg-start justify-content-lg-between">
@@ -136,9 +136,21 @@
 		</div>
 	</section>
 
+	<!------- MENUKORT DIVIDER ------->
+	<section class="menu-divider position-relative z-2" aria-label="Se menukortet">
+
+		<!-- Dekorativ kaffebønne grafik -->
+		<picture>
+			<source media="(min-width: 1400px)" srcset="assets/img/gfx/food/coffee-beans_2.png">
+			<img class="menu-divider_beans position-absolute top-0 start-50 translate-middle w-100 h-auto pe-none" src="assets/img/gfx/food/coffee-beans_1.png" alt="">
+		</picture>
+
+		<!-- Link til menukortet -->
+		<a class="btn rounded-pill bg-cta text-black position-absolute top-0 start-50 z-1 menu-divider_link" href="menukort.html"><span class="d-lg-none">MENUKORT</span><span class="d-none d-lg-inline">SE MENUKORTET</span></a>
+	</section>
 
 	<!------- MÅNEDENS FAVORITTER SEKTION ------->
-	<section class="monthly position-relative overflow-hidden" aria-label="Månedens favoritter">
+	<section class="monthly position-relative z-0 overflow-hidden" aria-label="Månedens favoritter">
 
 		<!-- Desktopvisning af månedens favoritter -->
 		<div class="monthly_desktop d-none d-lg-flex flex-column position-relative">
@@ -164,11 +176,14 @@
 			<!-- Månedens cookie -->
 			<article class="monthly_feature monthly_feature--cookie d-flex align-items-center">
 				<div class="monthly_copy">
+
 					<!-- Overskrift og beskrivelse -->
 					<h2 class="monthly_title">MÅNEDENS COOKIE</h2>
 					<p>Sprød i kanten. Blød i midten. Og fyldt med alt det gode. Månedens cookie er den søde makker til din kaffepause.</p>
+
 					<p>Tag én til kaffen, del med en ven – eller behold den helt for dig selv. Vi dømmer ikke.</p>
 					<!-- Link til mere om favoritten -->
+
 					<a class="monthly_link" href="menukort.html">Se hele udvalget <span aria-hidden="true">↗</span></a>
 				</div>
 
@@ -181,7 +196,7 @@
 		<!-- Mobilvisning af månedens favoritter -->
 		<div class="monthly_mobile d-lg-none position-relative" data-monthly-carousel>
 
-			<!-- Carouselens synlige område og kortspor -->
+			<!-- Carousels synlige område og kortspor -->
 			<div class="monthly_viewport position-relative w-100 overflow-hidden">
 				<div class="monthly_track d-flex">
 
@@ -216,7 +231,6 @@
 						</div>
 
 						<!-- Produktbillede -->
-
 						<img class="monthly_card-product monthly_card-product--coffee" src="assets/img/gfx/food/coffe_01.png" alt="Iced coffee med isterninger">
 
 					</article>
