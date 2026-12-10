@@ -346,7 +346,7 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 .kaf-intro_description,
 .kaf-intro_emphasis {
 	margin: 0;
-	font-size: 15px;
+	font-size: 18px;
 	line-height: 1.6;
 }
 
@@ -402,7 +402,7 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	// Tilpasser introduktionsteksten til desktoplayoutet.
 	.kaf-intro_description,
 	.kaf-intro_emphasis {
-		font-size: 14px;
+		font-size: 18px;
 		line-height: 1.5;
 	}
 
@@ -786,6 +786,293 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	}
 }
 /* -------------- MÅNEDENS FAVORITTER -------------- */
+
+
+/* -------------- DET DE' SKER -------------- */
+// Sektionen bruger et centreret, vandret kortspor på mobil og et fast kortgrid på desktop.
+.events-section {
+	padding: 48px 0 70px;
+}
+
+// Viewportet trækkes ud til skærmens kanter på mobil; pan-y lader stadig siden rulle lodret ved swipe.
+.events-viewport {
+	position: relative;
+	left: 50%;
+	width: 100vw;
+	margin-top: clamp(42px, 7vw, 56px);
+	touch-action: pan-y;
+	transform: translateX(-50%);
+}
+
+// Sporet er bredere end viewportet på mobil og flyttes af JavaScript; transitionen styrer glidningen.
+.events-track {
+	width: max-content;
+	gap: 24px;
+	margin: 0 auto;
+	transition: transform 480ms cubic-bezier(0.22, 0.61, 0.36, 1);
+	will-change: transform;
+}
+
+// Kortene har flydende mobilmål, en lys kant og en mindre grundskalering, så fokus kan markeres tydeligt.
+.events-card {
+	display: flex;
+	flex-direction: column;
+	flex: 0 0 clamp(210px, calc(30vw + 90px), 330px);
+	height: clamp(264px, calc(38vw + 110px), 410px);
+	min-width: 0;
+	border: 1.5px solid $white;
+	border-radius: 17px;
+	background: $morkebrun;
+	color: #F1EBDD;
+	overflow: hidden;
+	transform: scale(0.91);
+	transition: transform 360ms ease;
+}
+
+// JavaScript tilføjer is-active til det centrerede kort og leverer rotationsretningen via CSS-variablen.
+.events-card.is-active {
+	transform: rotate(var(--events-rotation, 3deg)) scale(1.04);
+}
+
+@include media-breakpoint-down(lg) {
+	// Mobil- og tabletregler frem til lg fordeler tekstblokkens indhold med luft mellem kategori, titel og tekst.
+	.events-card-copy {
+		display: flex;
+		justify-content: space-evenly;
+		padding: clamp(12px, 2vw, 16px);
+	}
+
+	// Nulstil standardmargener, så tekstblokken kan bruge sin egen jævne lodrette fordeling.
+	.events-card-category,
+	.events-card-title {
+		margin: 0;
+	}
+}
+
+// Billedet fylder den øverste del af kortet; cover beskærer fotos, mens særregler nedenfor viser grafik helt.
+.events-card-image {
+	height: 57%;
+	flex: 0 0 57%;
+	object-fit: cover;
+}
+
+// Cookiegrafikken har farvet baggrund og luft omkring motivet i stedet for at blive beskåret.
+.events-card--cookie .events-card-image {
+	padding: 10px;
+	background: #DC9B5D;
+	object-fit: contain;
+}
+
+// Titty tirsdag-grafikken holdes inden for billedfeltet med lys baggrund og en smal indvendig afstand.
+.events-card--titty .events-card-image {
+	padding: 4px;
+	background: #F1EBDD;
+	object-fit: contain;
+}
+
+// Tekstfeltet optager resten af kortets højde; mobilpadding skalerer med viewportet for at bevare læsbarheden.
+.events-card-copy {
+	min-height: 0;
+	flex: 1 1 auto;
+	padding: clamp(12px, 2vw, 18px);
+}
+
+// Kategoriens små versaler adskilles fra overskriften med bogstavafstand og en begrænset bundafstand.
+.events-card-category {
+	margin: 0 0 5px;
+	font-size: clamp(9px, 1.2vw, 11px);
+	letter-spacing: 0.08em;
+}
+
+// Dosis og tæt linjeafstand giver korttitlen en tydelig, kompakt overskrift.
+.events-card-title {
+	margin: 0 0 4px;
+	font-family: "Dosis", sans-serif;
+	font-size: clamp(20px, 2.8vw, 24px);
+	font-weight: 700;
+	line-height: 1.08;
+}
+
+// Beskrivelsen holdes læsbar på smalle kort med responsiv størrelse og rolig linjeafstand.
+.events-card-description {
+	margin: 0;
+	font-size: clamp(12px, 1.7vw, 14px);
+	line-height: 1.5;
+}
+
+// Prikkerne viser mobilens aktive originalkort; JavaScript skifter både klasse og ARIA-tilstand.
+.events-dots {
+	gap: 7px;
+	margin-top: 21px;
+}
+
+// Små runde knapper får en dæmpet standardfarve, mens den aktive prik får fuld kontrast.
+.events-dot {
+	width: 8px;
+	height: 8px;
+	padding: 0;
+	border: 0;
+	border-radius: 50%;
+	background: rgba($morkebrun, 0.55);
+}
+
+// Den fulde farve gør det aktuelle kort synligt uden at ændre prikkernes størrelse eller placering.
+.events-dot.is-active {
+	background: $morkebrun;
+}
+
+// Handlingslinks holdes samlet under kortene med fast afstand mellem knapperne.
+.events-actions {
+	gap: 12px;
+	margin-top: 22px;
+}
+
+@include media-breakpoint-up(lg) {
+	// På desktop får sektionen mere luft, og viewportet begrænses til gridets læsbare bredde.
+	.events-section {
+		padding: 50px 0 70px;
+	}
+
+	// Skift fra udvidet mobilviewport til almindelig centreret desktopcontainer.
+	.events-viewport {
+		left: auto;
+		width: 100%;
+		max-width: 1050px;
+		margin: 32px auto 0;
+		transform: none;
+	}
+
+	// De tre originalkort vises i kolonner; transform overskrives, fordi mobilsporet ikke flyttes på desktop.
+	.events-track {
+		width: 100%;
+		display: grid !important;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+		gap: 24px;
+		transform: none !important;
+		will-change: auto;
+	}
+
+	// Alle kort har samme desktopmål, og aktivkortets mobilrotation/skala slås fra uden hover.
+	.events-card,
+	.events-card.is-active {
+		width: 100%;
+		height: 350px;
+		transform: none;
+	}
+
+	// Kopierne er kun nødvendige for mobilens uendelige løkke og skjules derfor i desktopgriddet.
+	.events-card[data-events-clone] {
+		display: none;
+	}
+
+	// Desktopbilleder får fast højde; cover bevarer fotoudsnit, mens de enkelte grafikker kan bruge contain.
+	.events-card-image {
+		height: 205px;
+		flex-basis: 205px;
+		object-fit: cover;
+		object-position: center;
+		padding: 0;
+	}
+
+	.events-card--cookie .events-card-image {
+		object-fit: contain;
+		padding: 10px;
+	}
+
+	.events-card--titty .events-card-image {
+		object-fit: contain;
+		padding: 4px;
+	}
+
+	.events-card--beans .events-card-image {
+		object-position: center 70%;
+	}
+
+	// Tekstfeltet fordeler indholdet omkring midten af kortet og bruger fast desktoppadding.
+	.events-card-copy {
+		flex: 1 1 auto;
+		justify-content: center;
+		gap: 8px;
+		min-height: 0;
+		padding: 14px;
+	}
+
+	// Ensartede margener giver kortets tekstdele afstand via flex-gap i stedet for browserens standardmargener.
+	.events-card-category,
+	.events-card-title,
+	.events-card-description {
+		margin: 0;
+	}
+
+	// Desktoptypografien er fast, så alle tre kolonner får ensartet hierarki uanset viewportbredde.
+	.events-intro {
+		font-size: 18px;
+	}
+
+	.events-card-category {
+		font-size: 11px;
+	}
+
+	.events-card-title {
+		font-size: 22px;
+		font-weight: 600;
+		line-height: 1;
+	}
+
+	.events-card-description {
+		font-size: 14px;
+		line-height: 1.5;
+	}
+
+	// Indikatorerne bruges kun på mobil, hvor brugeren kan skifte mellem kortene.
+	.events-dots {
+		display: none !important;
+	}
+
+	// Mere afstand på desktop adskiller handlingslinks fra kortgriddet.
+	.events-actions {
+		margin-top: 36px;
+	}
+}
+
+@include media-breakpoint-up(xl) {
+	// På brede skærme øges kort- og billedhøjden lidt, så gridet udnytter den ekstra plads.
+	.events-card,
+	.events-card.is-active {
+		height: 360px;
+	}
+
+	.events-card-image {
+		height: 215px;
+		flex-basis: 215px;
+	}
+
+	.events-card-copy {
+		padding: 14px;
+	}
+}
+
+@media (hover: hover) and (min-width: 992px) {
+	// Kun enheder med præcis hover får kortløft; ulige og lige placeringer vipper hver sin vej.
+	.events-card:nth-child(odd):hover {
+		z-index: 1;
+		transform: rotate(-2deg) scale(1.07);
+	}
+
+	.events-card:nth-child(even):hover {
+		z-index: 1;
+		transform: rotate(2deg) scale(1.07);
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	// Respekter systemets bevægelsesvalg ved at fjerne glidning og kortanimationer.
+	.events-track,
+	.events-card {
+		transition: none;
+	}
+}
+/* -------------- DET DE' SKER -------------- */
 
 
 //----- Footer -----\\
