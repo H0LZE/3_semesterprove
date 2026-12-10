@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="50px" height="50px" viewBox="0 0 515 516"
+     role="img" aria-label="Image icon">
+  <!-- White image glyph with transparent cutouts. SVG is resolution-independent. -->
+  <path fill="#FFFFFF" fill-rule="evenodd" d="
+    M 60 17
+    H 458
+    C 490 17 515 42 515 74
+    V 440
+    C 515 472 490 497 458 497
+    H 60
+    C 28 497 3 472 3 440
+    V 74
+    C 3 42 28 17 60 17
+    Z
+
+    M 334 103
+    A 56 56 0 1 0 334 215
+    A 56 56 0 1 0 334 103
+    Z
+
+    M 70 421
+    L 163 231
+    C 171 214 185 213 197 228
+    L 295 351
+    C 307 366 323 365 339 349
+    L 351 336
+    C 364 320 380 319 393 337
+    L 451 418
+    C 460 431 453 443 438 443
+    H 87
+    C 71 443 64 434 70 421
+    Z
+  "/>
+</svg>
