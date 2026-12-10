@@ -794,6 +794,24 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	padding: 48px 0 70px;
 }
 
+@include media-breakpoint-down(lg) {
+	// Mobil og tablet nulstiller overskriftens ekstra topafstand og balancerer sektionens padding.
+	.events-section {
+		padding: 48px 0;
+	}
+
+	.events-section .kaf-intro_title {
+		margin-top: 0 !important;
+	}
+}
+
+@include media-breakpoint-up(lg) {
+	// På desktop reduceres overskriftens ekstra topafstand en smule.
+	.events-section .kaf-intro_title {
+		margin-top: 1rem !important;
+	}
+}
+
 // Viewportet trækkes ud til skærmens kanter på mobil; pan-y lader stadig siden rulle lodret ved swipe.
 .events-viewport {
 	position: relative;
@@ -1214,6 +1232,7 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 	.insta-description {
 		left: calc(31px - max(0px, (100vw - 606px) / 2) - 9vw);
 		font-size: 18px;
+		white-space: nowrap;
 	}
 }
 
