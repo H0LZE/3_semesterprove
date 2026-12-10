@@ -304,6 +304,41 @@
 			</div>
 		</div>
 	</section>
+
+	<!------- #KAFHUSET ------->
+	<section class="insta-section" aria-labelledby="insta-title" data-insta-carousel>
+		
+		<!-- Samlet tekstområde, så overskrift og beskrivelse står på linje over carousellen. -->
+		<div class="insta-content">
+			
+			<!-- Overskriften linker til KAF Husets Instagram-profil og navngiver sektionen. -->
+			<h2 class="insta-heading" id="insta-title"><a class="insta-title" href="https://www.instagram.com/kafhuset/" target="_blank" rel="noopener noreferrer">#KAFHUSET</a></h2>
+			
+			<!-- Kort introduktion direkte under profiloverskriften. -->
+			
+			<p class="insta-description">Følg med i hverdagen, oplevelserne og de små øjeblikke hos KAF Huset.</p>
+		</div>
+		
+		<!-- Carousel-wrapperen placerer desktopknapperne på hver sin side af opslagene. -->
+		<div class="insta-carousel">
+			
+			<!-- JavaScript bruger data-attributten til at flytte ét opslag tilbage. -->
+			<button class="insta-arrow insta-arrow--previous" type="button" data-insta-previous aria-label="Vis forrige Instagram-opslag"></button>
+			
+			<!-- Viewportet viser udsnittet af opslag og giver mobilbrugeren mulighed for at swipe. -->
+			<div class="insta-viewport" data-insta-viewport aria-label="Opslag fra KAF Husets Instagram" aria-live="off">
+				
+				<!-- JavaScript indsætter kortene fra JSON-filen og deres loop-kopier i dette spor. -->
+				<div class="insta-track" data-insta-track></div>
+			
+			</div>
+			
+			<!-- JavaScript bruger data-attributten til at flytte ét opslag frem. -->
+			<button class="insta-arrow insta-arrow--next" type="button" data-insta-next aria-label="Vis næste Instagram-opslag"></button>
+		
+		</div>
+	</section>
+
 </main>
 
 
@@ -312,6 +347,7 @@
 
 <script src="assets/js/fav-carousel.js" defer></script>
 <script src="assets/js/events-carousel.js" defer></script>
+<script src="assets/js/insta-carousel.js" defer></script>
 
 
 </body>

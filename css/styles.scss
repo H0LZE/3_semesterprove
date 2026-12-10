@@ -1075,6 +1075,252 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 /* -------------- DET DE' SKER -------------- */
 
 
+/* -------------- #KAFHUSET -------------- */
+// Samler Instagram-opslagene på den lyse baggrund og giver sektionen luft omkring indholdet.
+.insta-section {
+	padding: 48px 0 56px;
+	background: $white;
+	color: $morkebrun;
+}
+
+// Holder tekstens bredde på linje med carouselens indhold og centrerer den på siden.
+.insta-content {
+	width: calc(100% - 16px);
+	margin: 0 0 30px 8px;
+	padding-left: calc(9% + 9px);
+}
+
+// Nulstiller overskriftens standardmargen, så afstanden styres af sektionens egne regler.
+.insta-heading {
+	margin: 0;
+	font-size: inherit;
+}
+
+// Giver profil-linket et tydeligt overskriftsudtryk med projektets Dosis-skrifttype.
+.insta-title {
+	position: relative;
+	left: calc(-9vw - 1px); // På små skærme føres kun overskriften tilbage til dens tidligere 16px-kant.
+	display: inline-block;
+	color: inherit;
+	font-family: "Dosis", sans-serif;
+	font-size: clamp(42px, 8vw, 58px);
+	font-weight: 600;
+	line-height: 1;
+}
+
+// Holder introduktionen tæt under overskriften.
+.insta-description {
+	position: relative;
+	left: calc(-9vw - 1px); // Brødteksten får samme tidligere venstrekant som mobiloverskriften.
+	margin: 6px 0 0;
+	font-size: 18px;
+}
+
+// Centrerer carouselens samlede bredde og giver lidt sideluft på mobil.
+.insta-carousel {
+	width: min(100% - 16px, 1280px);
+	margin: 0 auto;
+}
+
+// Afgrænser den synlige række; mobilens swipe snapper til midten, mens JavaScript styrer den glidende animation.
+.insta-viewport {
+	width: 100%;
+	overflow-x: auto;
+	overscroll-behavior-x: contain; // Holder vandret swipe i carouselens område i stedet for at flytte hele siden.
+	scrollbar-width: none;
+	scroll-snap-type: x mandatory; // Browseren lander på nærmeste kort efter et swipe.
+	touch-action: pan-x; // Reserverer den vandrette gestus til carouselens kort.
+}
+
+// Skjuler scrollbarens visuelle spor, mens viewportet fortsat kan rulles på mobil.
+.insta-viewport::-webkit-scrollbar {
+	display: none;
+}
+
+// Holder opslagene på én vandret række med ens afstand og indvendig luft ved kanterne.
+.insta-track {
+	display: flex;
+	width: max-content;
+	margin: 0 auto;
+	gap: 12px;
+	padding: 0 8px;
+}
+
+// Giver hvert opslag en kvadratisk flade med afrundede hjørner og center-snap på mobil.
+.insta-card {
+	position: relative;
+	display: block;
+	flex: 0 0 clamp(240px, 72vw, 320px);
+	aspect-ratio: 1;
+	overflow: hidden;
+	border-radius: 18px;
+	scroll-snap-align: center;
+	-webkit-user-drag: none;
+}
+
+// Lader fotoet fylde hele kortet uden at strække eller forvride billedet.
+.insta-card img:first-child {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+// Forankrer JSON-opslagets formatikon øverst til højre over billedet.
+.insta-card-icon {
+	position: absolute;
+	top: 12px;
+	right: 12px;
+	width: 22px;
+	height: 22px;
+	filter: drop-shadow(0 1px 2px rgb(0 0 0 / 35%));
+}
+
+// Skjuler piletasterne på mobil, hvor swipe er den primære manuelle navigation.
+.insta-arrow {
+	display: none;
+}
+
+// Matcher mobilkortets venstrekant og tekstpadding, også når kortsporet når sin maksimumbredde.
+@include media-breakpoint-up(sm) {
+	.insta-content {
+		width: min(100vw, 606px);
+		margin-left: max(0px, calc((100vw - 606px) / 2));
+	}
+
+	.insta-title {
+		left: calc(7px - max(0px, (100vw - 606px) / 2) - 9vw); // Bevarer den tidligere tekstkant, når mobilkortet når sin maxbredde.
+	}
+
+	.insta-description {
+		left: calc(7px - max(0px, (100vw - 606px) / 2) - 9vw);
+	}
+}
+
+// Giver overskrift og intro mere plads fra tabletstørrelse og opefter.
+@include media-breakpoint-up(md) {
+	.insta-section {
+		padding: 58px 0 68px;
+	}
+
+	.insta-content {
+		margin-bottom: 42px;
+	}
+
+	.insta-title {
+		left: calc(31px - max(0px, (100vw - 606px) / 2) - 9vw); // Tabletudgaven havde tidligere 40px venstreindryk.
+		font-size: clamp(58px, 7vw, 76px);
+	}
+
+	.insta-description {
+		left: calc(31px - max(0px, (100vw - 606px) / 2) - 9vw);
+		font-size: 18px;
+	}
+}
+
+
+// Ved lg svarer layoutet til JavaScriptets desktoptilstand med faste pile og uden musedrag.
+@include media-breakpoint-up(lg) {
+	// Følger MÅNEDENS COOKIE: samme indre bredde som desktopkortene og samme tekstindryk.
+	.insta-content {
+		width: min(89%, 1200px);
+		margin-right: auto;
+		margin-left: auto;
+		padding-left: 2%;
+	}
+
+	.insta-title {
+		left: auto; // Beholder desktopoverskriftens justering med MÅNEDENS COOKIE.
+	}
+
+	.insta-description {
+		left: auto; // Holder beskrivelsen på samme desktoplinje som overskriften.
+	}
+
+	// Lægger knapperne ved hver sin side af viewportet uden at dække kortene.
+	.insta-carousel {
+		display: flex;
+		align-items: center;
+		gap: 20px;
+		width: min(100% - 64px, 1280px);
+	}
+
+	// Skjuler overskydende kort uden for udsnittet; JavaScript holder det aktive kort centreret.
+	.insta-viewport {
+		flex: 1 1 auto;
+		min-width: 0;
+		overflow: hidden;
+		scroll-snap-type: none;
+	}
+
+	// Gør kortene større på desktop, samtidig med at bredden følger den tilgængelige plads.
+	.insta-track {
+		gap: 12px;
+		padding: 0 8px;
+	}
+
+	// Tilpasser kortstørrelsen efter skærmbredden, så højst fem kort kan være synlige.
+	.insta-card {
+		flex-basis: clamp(220px, 23vw, 300px);
+	}
+
+	// Centrerer knap og pil i en kompakt, rund pille med projektets CTA-farve.
+	.insta-arrow {
+		display: flex;
+		flex: 0 0 42px;
+		width: 42px;
+		height: 42px;
+		align-items: center;
+		justify-content: center;
+		border: 0;
+		border-radius: 999px;
+		padding: 0;
+		background: $cta;
+		cursor: pointer;
+	}
+
+	// Tegner en enkel pil med kanter, så den kan centreres uafhængigt af skrifttypens baseline.
+	.insta-arrow::before {
+		width: 10px;
+		height: 10px;
+		border-top: 2px solid $morkebrun;
+		border-right: 2px solid $morkebrun;
+		content: "";
+	}
+
+	// Drejer den fælles pilform mod venstre og finjusterer dens visuelle midte.
+	.insta-arrow--previous::before {
+		transform: translateX(2px) rotate(-135deg);
+	}
+
+	// Drejer den fælles pilform mod højre og finjusterer dens visuelle midte.
+	.insta-arrow--next::before {
+		transform: translateX(-2px) rotate(45deg);
+	}
+}
+
+// Månedens indhold får 8% sideafstand fra xl; hold samme venstrekant for teksten her.
+@include media-breakpoint-up(xl) {
+	.insta-content {
+		width: min(84%, 1200px);
+	}
+}
+
+// På xxl vokser månedens indre container til 1480px; #KAFHUSET følger den samme grænse.
+@include media-breakpoint-up(xxl) {
+	.insta-content {
+		width: min(84%, 1480px);
+	}
+}
+
+// Undgår at tilføje en blød rulleeffekt oven på brugerens valg om reduceret bevægelse.
+@media (prefers-reduced-motion: reduce) {
+	.insta-track {
+		scroll-behavior: auto;
+	}
+}
+/* -------------- #KAFHUSET -------------- */
+
+
 //----- Footer -----\\
 .footer {
 	position: relative;
