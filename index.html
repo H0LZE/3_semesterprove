@@ -150,7 +150,7 @@
 	</section>
 
 	<!------- MÅNEDENS FAVORITTER SEKTION ------->
-	<section class="monthly position-relative z-0 overflow-hidden" aria-label="Månedens favoritter">
+	<section class="monthly position-relative z-0 overflow-hidden mb-lg-5" aria-label="Månedens favoritter">
 
 		<!-- Desktopvisning af månedens favoritter -->
 		<div class="monthly_desktop d-none d-lg-flex flex-column position-relative">
@@ -245,13 +245,74 @@
 
 		</div>
 	</section>
+
+	<!------- DET DE' SKER SEKTION ------->
+	<section class="events-section bg-brun text-white text-center overflow-hidden" aria-labelledby="events-title" data-events-carousel>
+		<div class="container">
+
+			<!-- Sektionstitel og introduktion -->
+			<h2 class="kaf-intro_title mb-1 mt-5" id="events-title">DET DE’ SKER</h2>
+			<p class="events-intro kaf-intro_description mb-0">Små øjeblikke, store kaffepauser. Her er lidt af livet i huset.</p>
+
+			<!-- Eventkort og carousel -->
+			<div class="events-viewport" data-events-viewport>
+				<div class="events-track d-flex" data-events-track>
+
+					<!-- Cookiekort -->
+					<a class="events-card events-card--cookie text-start" href="event.html">
+						<img class="events-card-image d-block w-100" src="assets/img/gfx/food/cookie_02.png" alt="Chocolate chip cookie">
+						<div class="events-card-copy d-flex flex-column">
+							<p class="events-card-category">DEN SØDE SIDE</p>
+							<h3 class="events-card-title">Ny måneds cookie</h3>
+							<p class="events-card-description">Kaffe og cookies. Nogle ting hører bare sammen.</p>
+						</div>
+					</a>
+
+					<!-- Titty tirsdag -->
+					<a class="events-card events-card--titty text-start" href="event.html">
+						<img class="events-card-image d-block w-100" src="assets/img/gfx/food/titty-tirsdag.png" alt="To kopper kaffe i lyserøde bh’er">
+						<div class="events-card-copy d-flex flex-column">
+							<p class="events-card-category">LIVET I HUSET</p>
+							<h3 class="events-card-title">Titty tirsdag</h3>
+							<p class="events-card-description">Tag pigerne under armen og ta’ en kop kaf</p>
+						</div>
+					</a>
+
+					<!-- Bønnekort -->
+					<a class="events-card events-card--beans text-start" href="event.html">
+						<img class="events-card-image d-block w-100" src="assets/img/gfx/food/kaffebønner.webp" alt="Friskristede kaffebønner hældes ud af en pose">
+						<div class="events-card-copy d-flex flex-column">
+							<p class="events-card-category">NYHED</p>
+							<h3 class="events-card-title">Nye bønner på vej!</h3>
+							<p class="events-card-description">Glæd jer til vores nye bønner der er på vej!</p>
+						</div>
+					</a>
+				</div>
+			</div>
+
+			<!-- Navigation til hvert eventkort -->
+			<div class="events-dots d-flex justify-content-center" role="group" aria-label="Vælg et event">
+				<button class="events-dot" type="button" aria-label="Vis Ny måneds cookie" aria-current="false"></button>
+				<button class="events-dot is-active" type="button" aria-label="Vis Titty tirsdag" aria-current="true"></button>
+				<button class="events-dot" type="button" aria-label="Vis Nye bønner på vej" aria-current="false"></button>
+			</div>
+
+			<!-- Links til events og booking -->
+			<div class="events-actions d-flex flex-wrap justify-content-center">
+				<a class="btn rounded-pill bg-cta text-black hero_button" href="event.html">Se alle events</a>
+				<a class="btn rounded-pill bg-white text-black hero_button" href="kontakt.html">Book lokaler</a>
+			</div>
+		</div>
+	</section>
 </main>
 
 
-<!------- BOOTSTRAP SCRIPT ------->
+<!------- SCRIPTS ------->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 
-<!------- FAV-CAROUSEL SCRIPT ------->
 <script src="assets/js/fav-carousel.js" defer></script>
+<script src="assets/js/events-carousel.js" defer></script>
+
+
 </body>
 </html>
