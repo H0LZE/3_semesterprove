@@ -1,0 +1,74 @@
+[
+  {
+    "id": "post_01",
+    "image": "assets/img/photos/insta/post_01.jpg",
+    "icon": "assets/img/icon/reel.svg",
+    "url": "https://www.instagram.com/reel/DguoELbiwPv/"
+  },
+  {
+    "id": "post_02",
+    "image": "assets/img/photos/insta/post_02.jpg",
+    "icon": "assets/img/icon/reel.svg",
+    "url": "https://www.instagram.com/reel/DguEsilRj3y/"
+  },
+  {
+    "id": "post_03",
+    "image": "assets/img/photos/insta/post_03.jpg",
+    "icon": "assets/img/icon/reel.svg",
+    "url": "https://www.instagram.com/reel/DgrxcYCCaoH/"
+  },
+  {
+    "id": "post_04",
+    "image": "assets/img/photos/insta/post_04.jpg",
+    "icon": "assets/img/icon/crsl.svg",
+    "url": "https://www.instagram.com/p/DgkDhOAEYGu/"
+  },
+  {
+    "id": "post_05",
+    "image": "assets/img/photos/insta/post_05.jpg",
+    "icon": "assets/img/icon/post.svg",
+    "url": "https://www.instagram.com/p/DgPMR5DxN5i/"
+  },
+  {
+    "id": "post_06",
+    "image": "assets/img/photos/insta/post_06.jpg",
+    "icon": "assets/img/icon/crsl.svg",
+    "url": "https://www.instagram.com/p/DgHZ9p-EU7i/"
+  },
+  {
+    "id": "post_07",
+    "image": "assets/img/photos/insta/post_07.jpg",
+    "icon": "assets/img/icon/reel.svg",
+    "url": "https://www.instagram.com/reel/Df-ASKMRm_l/"
+  },
+  {
+    "id": "post_08",
+    "image": "assets/img/photos/insta/post_08.jpg",
+    "icon": "assets/img/icon/reel.svg",
+    "url": "https://www.instagram.com/reel/Df6iWRgxJ0g/"
+  },
+  {
+    "id": "post_09",
+    "image": "assets/img/photos/insta/post_09.jpg",
+    "icon": "assets/img/icon/crsl.svg",
+    "url": "https://www.instagram.com/p/Df3-Wq1kRG6/"
+  },
+  {
+    "id": "post_10",
+    "image": "assets/img/photos/insta/post_10.jpg",
+    "icon": "assets/img/icon/reel.svg",
+    "url": "https://www.instagram.com/reel/Df1exc5xS5F/"
+  },
+  {
+    "id": "post_11",
+    "image": "assets/img/photos/insta/post_11.jpg",
+    "icon": "assets/img/icon/reel.svg",
+    "url": "https://www.instagram.com/reel/DfjhP7pR1z9/"
+  },
+  {
+    "id": "post_12",
+    "image": "assets/img/photos/insta/post_12.jpg",
+    "icon": "assets/img/icon/reel.svg",
+    "url": "https://www.instagram.com/reel/DfhDDRCRRPf/"
+  }
+]
