@@ -1309,336 +1309,6 @@ body.menu-body::before {
 	mask-image: radial-gradient(ellipse 115% 100% at 0% 0%, #000 0%, rgba(0, 0, 0, 0.82) 48%, transparent 100%);
 }
 
-/* -------------- ABOUT -------------- */
-.about-body {
-	background: $white;
-}
-
-.about-page {
-	position: relative;
-	isolation: isolate;
-	color: map-get($custom-colors, "morkebrun");
-	font-family: "Onest", sans-serif;
-}
-
-.about-story {
-	position: relative;
-	padding: 36px 0 52px;
-}
-
-.about-story::before {
-	position: absolute;
-	top: -96px;
-	left: 0;
-	z-index: -1;
-	width: 55%;
-	height: 470px;
-	background: url("../assets/img/gfx/bg/coffee-splatter.png") left top / auto 100% no-repeat;
-	content: "";
-	opacity: 0.11;
-	-webkit-mask-image: radial-gradient(ellipse 75% 100% at 0% 0%, #000 0%, rgba(0, 0, 0, 0.72) 50%, transparent 100%);
-	mask-image: radial-gradient(ellipse 75% 100% at 0% 0%, #000 0%, rgba(0, 0, 0, 0.72) 50%, transparent 100%);
-}
-
-.about-story::after {
-	position: absolute;
-	right: 0;
-	bottom: 0;
-	z-index: -1;
-	width: 52%;
-	height: 440px;
-	background: url("../assets/img/gfx/bg/coffee-splatter.png") right bottom / auto 100% no-repeat;
-	content: "";
-	opacity: 0.11;
-	-webkit-mask-image: radial-gradient(ellipse 100% 100% at 100% 100%, #000 0%, rgba(0, 0, 0, 0.72) 48%, transparent 100%);
-	mask-image: radial-gradient(ellipse 100% 100% at 100% 100%, #000 0%, rgba(0, 0, 0, 0.72) 48%, transparent 100%);
-}
-
-.about-container {
-	max-width: 1200px;
-}
-
-.about-row {
-	row-gap: 26px;
-}
-
-.about-copy {
-	position: relative;
-	z-index: 1;
-}
-
-.about-title {
-	margin: 0 0 8px;
-	font-family: "Dosis", sans-serif;
-	font-size: 40px;
-	font-weight: 600;
-	line-height: 1;
-}
-
-.about-copy p {
-	margin: 0;
-	font-size: 14px;
-	line-height: 1.65;
-}
-
-.about-est {
-	display: inline-block;
-	margin-top: 16px;
-	font-size: 11px;
-	font-weight: 700;
-}
-
-.about-signature {
-	display: block;
-	width: fit-content;
-	margin: 0 10% 0 auto;
-	color: $cta;
-	font-family: "Pacifico", cursive;
-	font-size: 36px;
-	line-height: 1.2;
-	transform: rotate(-8deg);
-}
-
-.about-polaroid--clara,
-.about-polaroid--farm {
-	flex: none;
-	width: 100%;
-	min-height: 0;
-	margin: 12px auto 28px;
-	padding: 7px 7px 10px;
-	background: #F8EFD9;
-	filter: drop-shadow(6px 8px 8px rgba($black, 0.28));
-	transform: rotate(2deg);
-}
-
-.about-polaroid--farm {
-	transform: rotate(-4deg);
-}
-
-.about-polaroid--clara::before,
-.about-polaroid--farm::before {
-	position: absolute;
-	top: -10px;
-	left: 50%;
-	z-index: 1;
-	width: 70px;
-	height: 16px;
-	background: rgba(#C9A184, 0.72);
-	box-shadow: 0 1px 2px rgba($black, 0.12);
-	content: "";
-	transform: translateX(-50%) rotate(-5deg);
-}
-
-.about-polaroid--clara .kaf-intro_portrait {
-	width: 100%;
-	height: 240px;
-	object-fit: cover;
-	object-position: center 42%;
-}
-
-.about-polaroid--farm .kaf-intro_portrait {
-	width: 100%;
-	height: 100%;
-	object-fit: cover;
-	transform: rotate(-5deg) scale(1.14);
-}
-
-.about-polaroid_photo {
-	min-height: 0;
-	flex: 1 1 auto;
-	overflow: hidden;
-}
-
-.about-farm {
-	margin-top: 28px;
-}
-
-.about-farm_copy {
-	padding-top: 0;
-}
-
-.about-link {
-	display: inline-block;
-	margin-top: 10px;
-	color: inherit;
-	font-size: 11px;
-	text-decoration: underline;
-	text-underline-offset: 3px;
-}
-
-.about-house {
-	position: relative;
-	z-index: 0;
-	padding: 32px 0 46px;
-}
-
-.about-house_title {
-	margin: 0 0 20px;
-	color: $white;
-	font-family: "Dosis", sans-serif;
-	font-size: 34px;
-	font-weight: 600;
-	line-height: 1;
-}
-
-.about-carousel {
-	max-width: 1020px;
-	margin: 0 auto;
-	padding-bottom: 20px;
-}
-
-.about-carousel .carousel-inner {
-	background: #e8e8e8;
-}
-
-.about-carousel .carousel-item img {
-	width: 100%;
-	height: auto;
-	aspect-ratio: 2 / 1;
-	object-fit: cover;
-}
-
-.about-carousel .carousel-indicators {
-	bottom: -4px;
-	margin-bottom: 0;
-}
-
-.about-carousel .carousel-indicators [data-bs-target] {
-	width: 8px;
-	height: 8px;
-	margin-right: 3px;
-	margin-left: 3px;
-	border: 0;
-	border-radius: 50%;
-}
-
-.about-beans {
-	position: absolute;
-	bottom: -46px;
-	right: 3%;
-	z-index: 2;
-	width: 190px;
-	height: 180px;
-	pointer-events: none;
-}
-
-.about-bean {
-	position: absolute;
-	width: 94px;
-	height: auto;
-}
-
-.about-bean--one {
-	top: 0;
-	right: 3px;
-	transform: rotate(17deg);
-}
-
-.about-bean--two {
-	top: 34px;
-	left: 25px;
-	width: 82px;
-	transform: rotate(-28deg);
-}
-
-.about-bean--three {
-	top: 68px;
-	right: 0;
-	width: 82px;
-	transform: rotate(12deg);
-}
-
-@include media-breakpoint-up(lg) {
-	.about-story {
-		padding: 28px 0 44px;
-	}
-
-	.about-row {
-		min-height: 300px;
-		row-gap: 0;
-	}
-
-	.about-title {
-		font-size: 44px;
-	}
-
-	.about-copy p {
-		font-size: 13px;
-		line-height: 1.7;
-	}
-
-	.about-signature {
-		margin-right: 5%;
-		font-size: 42px;
-	}
-
-	.about-polaroid--clara,
-	.about-polaroid--farm {
-		aspect-ratio: 1.28;
-		margin: 14px 0 26px;
-		padding: 8px 8px 14px;
-	}
-
-	.about-polaroid--clara .kaf-intro_portrait,
-	.about-polaroid--farm .kaf-intro_portrait {
-		min-height: 0;
-		height: auto;
-		flex: 1 1 auto;
-	}
-
-	.about-polaroid--clara::before,
-	.about-polaroid--farm::before {
-		top: -14px;
-		width: 90px;
-		height: 20px;
-	}
-
-	.about-story::before {
-		top: -120px;
-	}
-
-	.about-farm {
-		margin-top: 6px;
-	}
-
-	.about-house {
-		padding: 32px 0 48px;
-	}
-
-	.about-house_title {
-		margin-bottom: 24px;
-		font-size: 36px;
-	}
-
-	.about-beans {
-		bottom: -52px;
-		right: 5%;
-		width: 225px;
-		height: 210px;
-	}
-
-	.about-bean {
-		width: 112px;
-	}
-
-	.about-bean--two {
-		top: 40px;
-		left: 30px;
-		width: 96px;
-	}
-
-	.about-bean--three {
-		top: 80px;
-		width: 96px;
-	}
-
-	.about-story::after {
-		width: 62%;
-		height: 520px;
-	}
-}
-/* -------------- ABOUT -------------- */
-
 //----- MENUKORT OVERSKRIFT -----\\
 .menu-title {
 	font-size: 36px;
@@ -1839,3 +1509,493 @@ body.menu-body::before {
 }
 
 /* -------------- MENUKORT -------------- */
+
+/* -------------- ABOUT -------------- */
+
+// Sidens lyse baggrund.
+.about-body {
+	background: $white;
+}
+
+.about-page {
+	position: relative;
+	z-index: -1;
+	isolation: isolate; // Opretter en separat lagrækkefølge, så z-index på sidens elementer styres inden for denne sektion.
+	color: map-get($custom-colors, "morkebrun");
+	font-family: "Onest", sans-serif;
+}
+
+/* Hovedsektion med introduktion og kaffefarm. */
+.about-story {
+	position: relative;
+	padding: 36px 0 58px;
+}
+/* Øger afstanden omkring indholdet på mellemstore skærme. */
+@include media-breakpoint-up(md) {
+	.about-story {
+		padding: 38px 0 66px;
+	}
+}
+
+/* Dekorativt kaffestænk øverst til venstre i introduktionen. */
+.about-story::before {
+	position: absolute;
+	top: -96px;
+	left: 0;
+	z-index: -1; // Placerer kaffestænket bag sektionens indhold.
+	width: 55%;
+	height: 470px;
+	background: url("../assets/img/gfx/bg/coffee-splatter.png") left top / auto 100% no-repeat;
+	content: ""; // Opretter pseudo-elementet, så baggrundsbilledet kan vises.
+	opacity: 0.11; // Gør billedet diskret og gennemsigtigt.
+	// Radial gradient bruges som maske, så kaffestænket fader blødt ud.
+	// Masken er mest synlig i øverste venstre hjørne og bliver gradvist transparent.
+	-webkit-mask-image: radial-gradient(ellipse 75% 100% at 0% 0%, #000 0%, rgba(0, 0, 0, 0.72) 50%, transparent 100%);
+	mask-image: radial-gradient(ellipse 75% 100% at 0% 0%, #000 0%, rgba(0, 0, 0, 0.72) 50%, transparent 100%);
+}
+
+// Dekorativ kaffestænk nederst til højre i introduktionen.
+.about-story::after {
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	z-index: -1;
+	width: 52%;
+	height: 440px;
+	background: url("../assets/img/gfx/bg/coffee-splatter.png") right bottom / auto 100% no-repeat;
+	content: "";
+	opacity: 0.11;
+	// Masken placeres modsat det øverste kaffestænk.
+	// Den er mest synlig nederst til højre og fader ud mod resten af sektionen.
+	-webkit-mask-image: radial-gradient(ellipse 100% 100% at 100% 100%, #000 0%, rgba(0, 0, 0, 0.72) 48%, transparent 100%);
+	mask-image: radial-gradient(ellipse 100% 100% at 100% 100%, #000 0%, rgba(0, 0, 0, 0.72) 48%, transparent 100%);
+}
+
+/* Begrænser indholdets bredde og centrerer det på siden. */
+.about-container {
+	max-width: 1200px;
+}
+
+/* Afstand mellem kolonnerne i introduktionssektionen. */
+.about-row {
+	row-gap: 30px;
+}
+
+/* Tekstindhold placeres over de dekorative baggrundselementer. */
+.about-copy {
+	position: relative;
+	z-index: 1;
+}
+
+/* Overskrifter til introduktionen og kaffefarmen. */
+.about-title {
+	margin: 0 0 10px;
+	font-family: "Dosis", sans-serif;
+	font-size: 36px;
+	font-weight: 500;
+	line-height: 1; // Fjerner ekstra linjeafstand omkring overskriften.
+}
+
+/* Justerer overskriftens vægt og afstand på små skærme. */
+@include media-breakpoint-up(sm) {
+	.about-title {
+		margin: 0 0 12px;
+		font-weight: 600;
+	}
+}
+
+/* Gør overskriften større på mellemstore skærme. */
+@include media-breakpoint-up(md) {
+	.about-title {
+		margin: 0 0 14px;
+		font-size: 39px;
+	}
+}
+
+/* Yderligere tilpasning af overskriften på store skærme. */
+@include media-breakpoint-up(lg) {
+	.about-title {
+		margin: 0 0 15px;
+		font-size: 42px;
+	}
+}
+
+/* Brødtekst i introduktionens indholdsblokke. */
+.about-copy p {
+	margin: 0;
+	font-size: 12px;
+	line-height: 1.95;
+}
+
+/* Øger skriftstørrelsen på små skærme. */
+@include media-breakpoint-up(sm) {
+	.about-copy p {
+		font-size: 13px;
+		line-height: 2;
+	}
+}
+/* Gør brødteksten større og øger linjeafstanden på mellemstore skærme. */
+@include media-breakpoint-up(md) {
+	.about-copy p {
+		font-size: 14px;
+		line-height: 2.15;
+	}
+}
+
+// Etableringsår under introduktionen.
+.about-est {
+	display: inline-block;
+	margin-top: 16px;
+	font-size: 12px;
+	font-weight: 700;
+}
+
+/* Tilpasser størrelsen på etableringsåret til skærmbredden. */
+@include media-breakpoint-up(sm) {
+	.about-est {
+		font-size: 13px;
+	}
+}
+@include media-breakpoint-up(md) {
+	.about-est {
+		font-size: 15px;
+	}
+}
+@include media-breakpoint-up(lg) {
+	.about-est {
+		font-size: 16px;
+	}
+}
+
+
+// Signaturdetaljen under introduktionsteksten.
+.about-signature {
+	display: block;
+	width: fit-content; // Elementet får kun den bredde, teksten kræver.
+	margin: 0 10% 0 auto; // Placering mod højre med luft fra kanten.
+	color: $cta;
+	font-family: "Pacifico", cursive;
+	font-size: 36px;
+	line-height: 1.2;
+	font-weight: 200;
+	transform: translateY(-20px) rotate(-8deg); // Flytter signaturen op og drejer den let for et håndskrevet udtryk.
+}
+
+/* Tilpasser signaturens størrelse og placering på små skærme. */
+@include media-breakpoint-up(sm) {
+	.about-signature {
+		margin-right: 5%;
+		font-size: 38px;
+	}
+}
+
+/* Øger signaturens størrelse på mellemstore skærme. */
+@include media-breakpoint-up(md) {
+	.about-signature {
+		font-size: 42px;
+	}
+}
+
+/* Flytter signaturen længere op på store skærme. */
+@include media-breakpoint-up(lg) {
+	.about-signature {
+		font-size: 44px;
+		transform: translateY(-40px) rotate(-8deg);
+	}
+}
+
+
+// Fælles ramme og fotodetaljer til de to polaroidbilleder.
+.about-polaroid--clara,
+.about-polaroid--farm {
+	flex: none; // Forhindrer flexbox i at ændre elementets størrelse.
+	width: 90%;
+	aspect-ratio: 1.28; // Holder en fast bredde-højde-proportion på polaroidrammen.
+	min-height: 0;
+	margin: 12px auto 28px;
+	padding: 7px 7px 10px;
+	background: $morkebrun;
+	filter: drop-shadow(6px 8px 8px rgba($black, 0.28)); // Tilføjer en skygge, der følger elementets form.
+	transform: rotate(2deg);  // Giver billedet et let skævt polaroidudtryk.
+}
+
+/* Giver kaffefarmens polaroid en anden hældning. */
+.about-polaroid--farm {
+	transform: rotate(-4deg);
+}
+
+/* Dekorativ tape øverst på begge polaroidbilleder. */
+.about-polaroid--clara::before,
+.about-polaroid--farm::before {
+	position: absolute;
+	top: -10px;
+	left: 50%;
+	z-index: 1;
+	width: 70px;
+	height: 16px;
+	background: rgba(#C9A184, 0.72); // Gennemsigtig beige farve, der efterligner tape.
+	box-shadow: 0 1px 2px rgba($black, 0.12);
+	content: "";
+	transform: translateX(-50%) rotate(-5deg); // Centrerer tapen og giver den en let rotation.
+}
+
+/* Billedfeltet inde i polaroidrammen. */
+.about-polaroid_photo {
+	width: 100%;
+	height: 0;
+	min-height: 0;
+	flex: 1 1 auto; // Lader billedfeltet fylde den resterende plads i flex-containeren.
+	overflow: hidden; // Skjuler de dele af billedet, der går uden for billedfeltet.
+}
+
+// Holder portrættet dækkende i billedfeltet på alle skærmstørrelser.
+/* Sørger for, at portrættet fylder billedfeltet uden at blive forvrænget. */
+.about-polaroid_photo .kaf-intro_portrait {
+	width: 100%;
+	height: 100%;
+	object-fit: cover; // Beskærer billedet, så hele billedfeltet dækkes.
+}
+
+/* Justerer portrættets synlige udsnit, så motivet placeres korrekt. */
+.about-polaroid--clara .about-polaroid_photo .kaf-intro_portrait {
+	object-position: center 42%;
+}
+
+/* Giver kaffefarmens billede en ekstra rotation og let zoom. */
+.about-polaroid--farm .about-polaroid_photo .kaf-intro_portrait {
+	transform: rotate(-5deg) scale(1.08);
+}
+
+// Afstand og link til afsnittet om kaffefarmen.
+.about-farm {
+	margin-top: 28px;
+}
+
+/* Fjerner ekstra afstand over kaffefarmens tekst. */
+.about-farm_copy {
+	padding-top: 0;
+}
+
+/* Link til yderligere information om kaffefarmen. */
+.about-link {
+	display: inline-block;
+	margin-top: 10px;
+	color: inherit;
+	font-size: 11px;
+	text-decoration: underline;
+	text-underline-offset: 3px; // Flytter understregningen lidt væk fra teksten.
+}
+
+/* Justerer linkets størrelse på mellemstore skærme. */
+@include media-breakpoint-up(md) {
+	.about-link {
+		margin-top: 10px;
+		font-size: 12px;
+	}
+}
+
+/* Sektion med præsentation af KAF Huset. */
+.about-house {
+	position: relative;
+	z-index: 0;
+	padding: 32px 0 46px;
+}
+
+// Overskrift og billedvisning for KAF Huset.
+.about-house_title {
+	margin: 0 0 20px;
+	color: $white;
+	font-family: "Dosis", sans-serif;
+	font-size: 36px;
+	font-weight: 500;
+	line-height: 1;
+	letter-spacing: 1px;
+}
+
+/* Justerer overskriftens afstand og vægt på små skærme. */
+@include media-breakpoint-up(sm) {
+	.about-house_title {
+		margin: 0 0 25px;
+		font-weight: 600;
+	}
+}
+
+/* Øger overskriftens størrelse på mellemstore skærme. */
+@include media-breakpoint-up(md) {
+	.about-house_title {
+		margin: 0 0 30px;
+		font-size: 39px;
+	}
+}
+
+/* Yderligere størrelsestilpasning på store skærme. */
+@include media-breakpoint-up(lg) {
+	.about-house_title {
+		font-size: 42px;
+	}
+}
+
+/* Flex-container til billedkarrusellen. */
+.about-carousel {
+	display: flex;
+	align-items: center; // Centrerer pile og billeder lodret i forhold til hinanden.
+	gap: 6px; // Afstand mellem pile og billedfelt.
+	max-width: 1020px;
+	margin: 0 auto; // Centrerer karrusellen vandret.
+	padding-bottom: 20px;
+}
+
+/* Selve billedområdet i Bootstrap-karrusellen. */
+.about-carousel .carousel-inner {
+	order: 1; // Placering som midterste element i flex-containeren.
+	flex: 1 1 auto;
+	min-width: 0; // Tillader billedområdet at blive mindre end dets indhold.
+	background: #e8e8e8;
+}
+
+/* Fælles styling til forrige- og næste-pil. */
+.about-carousel .carousel-control-prev,
+.about-carousel .carousel-control-next {
+	position: static; // Fjerner Bootstraps absolutte standardplacering af pilene.
+	flex: 0 0 32px;
+	width: 32px;
+}
+
+/* Placering af forrige-pilen til venstre for billederne. */
+.about-carousel .carousel-control-prev {
+	order: 0;
+}
+
+/* Placering af næste-pilen til højre for billederne. */
+.about-carousel .carousel-control-next {
+	order: 2;
+}
+
+/* Tilpasser billederne i karrusellen. */
+.about-carousel .carousel-item img {
+	width: 100%;
+	height: auto;
+	aspect-ratio: 2 / 1; // Giver billederne et fast format på 2:1.
+	object-fit: cover; // Beskærer billederne, så de udfylder formatet.
+}
+
+/* Placering af karrusellens indikatorer under billedet. */
+.about-carousel .carousel-indicators {
+	bottom: -4px;
+	margin-bottom: 0;
+}
+
+/* Udseende på de små indikatorprikker. */
+.about-carousel .carousel-indicators [data-bs-target] {
+	width: 8px;
+	height: 8px;
+	margin-right: 3px;
+	margin-left: 3px;
+	border: 0;
+	border-radius: 50%;
+}
+
+/* Øger afstanden og bredden på pilene på mellemstore skærme. */
+@include media-breakpoint-up(md) {
+	.about-carousel {
+		gap: 12px;
+	}
+
+	.about-carousel .carousel-control-prev,
+	.about-carousel .carousel-control-next {
+		flex-basis: 40px;
+		width: 40px;
+	}
+}
+
+/* Container til de dekorative kaffebønner. */
+.about-beans {
+	position: absolute;
+	z-index: 2;
+	pointer-events: none; // Sørger for, at dekorationen ikke blokerer klik på andre elementer.
+	bottom: -110px;
+	right: 3%;
+	width: 225px;
+	height: 210px;
+}
+
+/* Fælles placering og størrelse for kaffebønnerne. */
+.about-bean {
+	position: absolute; // Gør det muligt at placere hver bønne individuelt i containeren.
+	width: 112px;
+	height: auto;
+}
+
+/* Første kaffebønne. */
+.about-bean--one {
+	top: 6px;
+	right: 3px;
+	transform: rotate(17deg);
+}
+
+/* Anden kaffebønne. */
+.about-bean--two {
+	top: 50px;
+	left: 28px;
+	width: 96px;
+	transform: rotate(-28deg);
+}
+
+/* Tredje kaffebønne. */
+.about-bean--three {
+	top: 94px;
+	right: -5px;
+	width: 96px;
+	transform: rotate(12deg);
+}
+
+/* Samlet tilpasning af About-siden på store skærme (992px og opefter). */
+@include media-breakpoint-up(lg) {
+	/* Justerer den lodrette afstand i introduktionssektionen. */
+	.about-story {
+		padding: 28px 0 44px;
+	}
+
+	/* Giver introduktionsrækken en minimumshøjde og fjerner rækkeafstanden. */
+	.about-row {
+		min-height: 300px;
+		row-gap: 0;
+	}
+
+	/* Tilpasser polaroidrammernes afstand og indvendige kant. */
+	.about-polaroid--clara,
+	.about-polaroid--farm {
+		margin: 14px auto 26px;
+		padding: 8px 8px 14px;
+	}
+
+	/* Gør tapen større og flytter den længere op på polaroidrammerne. */
+	.about-polaroid--clara::before,
+	.about-polaroid--farm::before {
+		top: -14px;
+		width: 90px;
+		height: 20px;
+	}
+
+	/* Flytter det øverste kaffestænk længere op på store skærme. */
+	.about-story::before {
+		top: -120px;
+	}
+
+	/* Reducerer afstanden over kaffefarmens afsnit. */
+	.about-farm {
+		margin-top: 6px;
+	}
+
+	/* Tilpasser KAF Huset-sektionens indvendige afstand. */
+	.about-house {
+		padding: 32px 0 48px;
+	}
+
+	/* Gør det nederste kaffestænk større på store skærme. */
+	.about-story::after {
+		width: 62%;
+		height: 520px;
+	}
+}
+/* -------------- ABOUT -------------- */
