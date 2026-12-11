@@ -121,7 +121,7 @@
 			function scheduleAutoplay() {
 				clearTimeout(autoplayTimer);
 				if (!paused && !reducedMotion.matches && count > 1) {
-					autoplayTimer = setTimeout(() => moveBy(1), 4200);
+					autoplayTimer = setTimeout(() => moveBy(1), 2200);
 				}
 			}
 
