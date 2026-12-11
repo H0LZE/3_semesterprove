@@ -144,23 +144,74 @@
             </div>
         </div>
     </section>
+
+
+    <!------- #KAFHUSET ------->
+    <section class="insta-section" aria-labelledby="insta-title" data-insta-carousel>
+
+        <!-- Samlet tekstområde, så overskrift og beskrivelse står på linje over carousellen. -->
+        <div class="insta-content">
+
+            <!-- Overskriften linker til KAF Husets Instagram-profil og navngiver sektionen. -->
+            <h2 class="insta-heading" id="insta-title"><a class="insta-title" href="https://www.instagram.com/kafhuset/" target="_blank" rel="noopener noreferrer">#KAFHUSET</a></h2>
+
+            <!-- Kort introduktion direkte under profiloverskriften. -->
+
+            <p class="insta-description">Følg med i hverdagen, oplevelserne og de små øjeblikke hos KAF Huset.</p>
+        </div>
+
+        <!-- Carousel-wrapperen placerer desktopknapperne på hver sin side af opslagene. -->
+        <div class="insta-carousel">
+
+            <!-- JavaScript bruger data-attributten til at flytte ét opslag tilbage. -->
+            <button class="insta-arrow insta-arrow--previous" type="button" data-insta-previous aria-label="Vis forrige Instagram-opslag"></button>
+
+            <!-- Viewportet viser udsnittet af opslag og giver mobilbrugeren mulighed for at swipe. -->
+            <div class="insta-viewport" data-insta-viewport aria-label="Opslag fra KAF Husets Instagram" aria-live="off">
+
+                <!-- JavaScript indsætter kortene fra JSON-filen og deres loop-kopier i dette spor. -->
+                <div class="insta-track" data-insta-track></div>
+
+            </div>
+
+            <!-- JavaScript bruger data-attributten til at flytte ét opslag frem. -->
+            <button class="insta-arrow insta-arrow--next" type="button" data-insta-next aria-label="Vis næste Instagram-opslag"></button>
+
+        </div>
+    </section>
+
+
+
+
 </main>
 
-<!-- Footer -->
+
+
+
+<!-- FOOTER -->
 <footer class="footer text-morkebrun">
     <div class="container footer_content w-100 bg-cta">
         <div class="row g-2">
+
+            <!-- VENSTRE SIDE - ADRESSE + TELEFON NR.  -->
             <div class="col-6 col-lg-4 footer_contact">
                 <p class="footer_overskrift mb-3 mb-sm-4">DET BAR’ KAF</p>
                 <h2 class="footer_underrubrik mb-1 mb-sm-2">Adresse</h2>
-                <address class="footer_address mb-3 mb-sm-4">Jernbanegade 17A, st.<br>4800 Nykøbing F</address>
+                <address class="footer_address mb-3 mb-sm-4">
+                    Jernbanegade 17A, st.<br>
+                    4800 Nykøbing F
+                </address>
                 <p class="footer_nummer mb-4 mb-sm-5">Tlf. nr. - 20202020</p>
+
+                <!-- ICONS -->
                 <nav class="footer_socialicons d-flex gap-1 gap-sm-2" aria-label="Sociale medier">
                     <a class="footer_social-link d-inline-flex align-items-center justify-content-center" href="#" aria-label="Facebook"><i class="fa-brands fa-square-facebook"></i></a>
                     <a class="footer_social-link d-inline-flex align-items-center justify-content-center" href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
                     <a class="footer_social-link d-inline-flex align-items-center justify-content-center" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
                 </nav>
             </div>
+
+            <!-- ÅBNINGSTIDER -->
             <div class="col-6 col-lg-8 footer_tider pt-2 pt-sm-3 ps-2 ps-lg-5 pe-lg-5">
                 <h2 class="footer_underrubrik mb-3 mb-sm-4">Åbningstider</h2>
                 <dl class="footer_tider-list mb-0">
@@ -170,10 +221,13 @@
                 </dl>
             </div>
         </div>
+
+        <!-- COOKIE BILLEDE -->
         <img class="footer_cookie" src="assets/img/gfx/food/bidtcookie.png" alt="" aria-hidden="true">
     </div>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/insta-carousel.js" defer></script>
 </body>
 </html>
