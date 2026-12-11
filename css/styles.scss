@@ -2483,9 +2483,11 @@ body.menu-body::before {
 		background: url("../assets/img/gfx/bg/coffee-splatter.png") left top / auto 100% no-repeat;
 		content: "";
 		opacity: 0.11;
+		/* Masken får kaffe-splattet til at fade blødt ud i baggrunden */
 		-webkit-mask-image: radial-gradient(ellipse 115% 100% at 0% 0%, #000 0%, rgba(0, 0, 0, 0.82) 48%, transparent 100%);
 		mask-image: radial-gradient(ellipse 115% 100% at 0% 0%, #000 0%, rgba(0, 0, 0, 0.82) 48%, transparent 100%);
 
+		/* Gør kaffe-splattet højere fra breakpoint md */
 		@include media-breakpoint-up(md) {
 			height: 640px;
 		}
@@ -2495,10 +2497,11 @@ body.menu-body::before {
 .event-page {
 	padding: 24px 0 42px;
 
+	/* Mere luft over indholdet på små skærme */
 	@include media-breakpoint-up(sm) {
 		padding-top: 32px;
 	}
-
+	/* Mere luft over og under indholdet på større skærme */
 	@include media-breakpoint-up(lg) {
 		padding: 42px 0 55px;
 	}
@@ -2512,7 +2515,7 @@ body.menu-body::before {
 	}
 }
 
-
+/* Samme maksimale bredde på intro og book-selv-sektionen */
 .event-intro,
 .event-bookselv {
 	max-width: 1050px;
@@ -2527,6 +2530,7 @@ body.menu-body::before {
 	font-weight: 500;
 	line-height: 1;
 
+	/* Gør overskriften lidt kraftigere på små skærme */
 	@include media-breakpoint-up(sm) {
 		font-weight: 600;
 	}
@@ -2576,6 +2580,7 @@ body.menu-body::before {
 	color: $white;
 	text-align: left;
 	box-shadow: 0 5px 8px rgba($black, 0.16);
+	/* Gør ændringer i placering og lysstyrke bløde */
 	transition: transform 160ms ease, filter 160ms ease;
 }
 
@@ -2586,7 +2591,7 @@ body.menu-body::before {
 	transform: translateY(-3px);
 }
 
-/* billede inde i cards */
+/* Billedets område i card */
 .event-card_image {
 	display: flex;
 	width: 100%;
@@ -2729,6 +2734,7 @@ body.menu-body::before {
 	color: $morkebrun;
 }
 
+/* modals header */
 .event-modal_header {
 	position: relative;
 	display: flex;
@@ -2745,6 +2751,7 @@ body.menu-body::before {
 	}
 }
 
+/* Overskrift i modalens header */
 .event-modal_header .modal-title {
 	max-width: 62%;
 	font-family: "Dosis", sans-serif;
@@ -2766,11 +2773,13 @@ body.menu-body::before {
 	}
 }
 
+/* Billede i modalens header */
 .event-modal_image {
 	display: block;
 	width: 65%;
 	height: 130px;
 	flex: 0 0 35%;
+	/* Sørger for at hele billedet er synligt uden beskæring */
 	object-fit: contain;
 
 	@include media-breakpoint-up(sm) {
@@ -2786,6 +2795,8 @@ body.menu-body::before {
 	}
 }
 
+
+/* Luk-knap i modalens øverste højre hjørne */
 .event-modal_close {
 	position: absolute;
 	top: 12px;
@@ -2793,6 +2804,8 @@ body.menu-body::before {
 	filter: none;
 }
 
+
+/* modals indhold */
 .event-modal_body {
 	padding: 16px;
 
@@ -2801,7 +2814,7 @@ body.menu-body::before {
 	}
 
 }
-
+/* Beskrivende tekst i starten af modalens indhold */
 .event-modal_description {
 	max-width: 390px;
 	margin: 0 auto 18px;
@@ -2817,6 +2830,7 @@ body.menu-body::before {
 	}
 }
 
+/* faktaoplysningerne (dato og pris) */
 .event-modal_facts {
 	position: relative;
 	display: grid;
@@ -2824,8 +2838,10 @@ body.menu-body::before {
 	margin-bottom: 16px;
 }
 
+/* Hver enkelt faktaoplysning - For hver div inde i class .event-modal_facts */
 .event-modal_facts > div {
 	display: grid;
+	/* Placerer ikon og tekst ved siden af hinanden */
 	grid-template-columns: max-content max-content;
 	min-height: 42px;
 	align-items: center;
@@ -2841,19 +2857,23 @@ body.menu-body::before {
 	}
 }
 
+/* Rammer kun en div, der kommer direkte efter en anden div */
 .event-modal_facts > div + div {
 	border: 0;
 }
 
+/* Lodret skillelinje mellem de to faktakolonner */
 .event-modal_facts::after {
 	position: absolute;
 	top: 0;
 	bottom: 0;
+	/* Placerer skillelinjen midt mellem de to kolonner */
 	left: 50%;
 	border-left: 1.5px solid rgba($morkebrun, 80);
 	content: "";
 }
 
+/* Ikoner i faktaoplysningerne */
 .event-modal_facts i {
 	font-size: 18px;
 
@@ -2868,15 +2888,18 @@ body.menu-body::before {
 	}
 }
 
+/* Fremhævet tekst i faktaoplysningerne (prisen og datoen) */
 .event-modal_facts strong {
 	font-weight: 700;
 }
 
+/* tidsplan sektion */
 .event-modal_schedule {
 	padding-top: 13px;
 	border-top: 1.5px solid rgba($morkebrun, 80);
 }
 
+/* Overskrift sektionen */
 .event-modal_schedule h3 {
 	margin: 0 0 8px;
 	font-family: "Dosis", sans-serif;
@@ -2893,10 +2916,12 @@ body.menu-body::before {
 	}
 }
 
+/* Afstand mellem ikon og overskrift */
 .event-modal_schedule h3 i {
 	margin-right: 6px;
 }
 
+/* Liste med punkter i eventets program */
 .event-modal_schedule ul {
 	margin-bottom: 16px;
 	margin-top: 10px;
@@ -2916,23 +2941,28 @@ body.menu-body::before {
 	}
 }
 
+/* bestil billet CTA knap */
 .event-modal_cta {
 	padding: 6px 18px;
 	color: $morkebrun;
 	font-size: 12px;
 	font-weight: 700;
 
+	/* Justerer overskriftens størrelse på små skærme. */
 	@include media-breakpoint-up(sm) {
 		font-size: 13px;
 	}
+	/* Justerer overskriftens størrelse på mellemstore skærme. */
 	@include media-breakpoint-up(md) {
 		font-size: 14px;
 	}
+	/* Justerer overskriftens størrelse på større skærme. */
 	@include media-breakpoint-up(lg) {
 		font-size: 15px;
 	}
 }
 
+/* Giver book-selv-sektionen ekstra afstand på desktop */
 @include media-breakpoint-up(lg) {
 	.event-bookselv {
 		padding-top: 40px;
