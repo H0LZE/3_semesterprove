@@ -36,7 +36,7 @@
 
 </head>
 
-<body>
+<body class="kontakt-body d-flex flex-column min-vh-100 position-relative bg-white">
 
 <!------- BOOTSTRAP NAVBAR ------->
 <nav class="navbar navbar-expand-lg py-2 navbar_root" aria-label="Hovednavigation">
@@ -81,6 +81,92 @@
     </div>
 </nav>
 
+<!------- KONTAKT & BOOKING SEKTION ------->
+<main class="kontakt-page flex-grow-1 position-relative">
+    <section class="container kontakt-section" aria-labelledby="kontakt-title">
+
+        <!-- Overskrift og introduktion -->
+        <header class="kontakt-intro text-center text-sm-start">
+            <h1 id="kontakt-title">KONTAKT &amp; BOOKING</h1>
+            <p>Vil du reservere et bord eller skrive til os?</p>
+        </header>
+
+        <!-- Bootstrap grid samler kontaktkortene responsivt. -->
+        <div class="kontakt-cards d-grid" id="kontaktkort">
+
+            <!-- Reserver bord -->
+            <article class="kontakt-card d-flex flex-column">
+
+                <!-- Kortbillede -->
+                <img class="kontakt-card_image w-100" src="assets/img/photos/cafe/cafe_shop_9.jpg" alt="Caféens hyggelige indretning med sofaer og stole">
+
+                <!-- Kortindhold og bookingknap -->
+                <div class="kontakt-card_content d-flex flex-column align-items-start flex-fill">
+                    <h2>Reserver bord</h2>
+                    <p>Reserver et bord online, og planlæg dit næste besøg hos Kaf Huset.</p>
+                    <a class="btn rounded-pill bg-cta kontakt-card_cta w-100 mt-auto" href="#">Reserver bord</a>
+
+                </div>
+            </article>
+
+            <!-- Kontaktformular -->
+            <article class="kontakt-card d-flex flex-column">
+
+                <!-- Kortbillede -->
+                <img class="kontakt-card_image w-100" src="assets/img/photos/cafe/cafe_shop_8.jpg" alt="KAF Husets røde skilt ved indgangen">
+
+                <!-- Kortindhold og kontaktknap -->
+                <div class="kontakt-card_content d-flex flex-column align-items-start flex-fill">
+                    <h2>Kontaktformular</h2>
+                    <p>Kontakt Kaf Huset med spørgsmål, forespørgsler og andre ønsker.</p>
+                    <a class="btn rounded-pill bg-cta kontakt-card_cta w-100 mt-auto" href="#">Kontakt os</a>
+
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+</main>
+
+<!------- FOOTER ------->
+<footer class="footer text-morkebrun pt-1">
+    <div class="container footer_content w-100 bg-cta">
+        <div class="row g-2">
+
+            <!-- Venstre side - adresse + telefon nr. -->
+            <div class="col-6 col-lg-4 footer_contact">
+                <p class="footer_overskrift mb-3 mb-sm-4">DET BAR’ KAF</p>
+                <h2 class="footer_underrubrik mb-1 mb-sm-2">Adresse</h2>
+                <address class="footer_address mb-3 mb-sm-4">
+                    Jernbanegade 17A, st.<br>
+                    4800 Nykøbing F
+                </address>
+                <p class="footer_nummer mb-4 mb-sm-5">Tlf. nr. - 20202020</p>
+
+                <!-- ikoner -->
+                <nav class="footer_socialicons d-flex gap-1 gap-sm-2" aria-label="Sociale medier">
+                    <a class="footer_social-link d-inline-flex align-items-center justify-content-center" href="#" aria-label="Facebook"><i class="fa-brands fa-square-facebook"></i></a>
+                    <a class="footer_social-link d-inline-flex align-items-center justify-content-center" href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a class="footer_social-link d-inline-flex align-items-center justify-content-center" href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </nav>
+            </div>
+
+            <!-- Åbningstider -->
+            <div class="col-6 col-lg-8 footer_tider pt-2 pt-sm-3 ps-2 ps-lg-5 pe-lg-5">
+                <h2 class="footer_underrubrik mb-3 mb-sm-4">Åbningstider</h2>
+                <dl class="footer_tider-list mb-0">
+                    <div class="row gx-0 gy-2 footer_tider-row"><dt class="col-6 col-lg-4 m-0 mb-2 mb-sm-3 fw-normal">Man - Fre</dt><dd class="col-6 col-lg-8 m-0 mb-2 mb-sm-3 fw-normal">10:00 - 17:30</dd></div>
+                    <div class="row gx-0 gy-2 footer_tider-row"><dt class="col-6 col-lg-4 m-0 mb-2 mb-sm-3 fw-normal">Lør</dt><dd class="col-6 col-lg-8 m-0 mb-2 mb-sm-3 fw-normal">10:00 - 15:00</dd></div>
+                    <div class="row gx-0 gy-2 footer_tider-row"><dt class="col-6 col-lg-4 m-0 mb-2 mb-sm-3 fw-normal">Søn</dt><dd class="col-6 col-lg-8 m-0 mb-2 mb-sm-3 fw-normal">LUKKET</dd></div>
+                </dl>
+            </div>
+        </div>
+
+        <!-- Cookie billede -->
+        <img class="footer_cookie" src="assets/img/gfx/food/bidtcookie.png" alt="" aria-hidden="true">
+    </div>
+</footer>
 
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>

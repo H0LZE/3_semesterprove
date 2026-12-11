@@ -1339,6 +1339,203 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 }
 /* -------------- #KAFHUSET -------------- */
 
+/* -------------- KONTAKT & BOOKING -------------- */
+// Sidens flex-kolonne fylder mindst hele viewportet. Main kan vokse, så footeren stadig skubbes til bunden på korte sider.
+.kontakt-body {
+	isolation: isolate;
+	background-image: none;
+}
+
+// Lægger teksturen som et fast, dekorativt lag bag hele siden. Lav opacity holder baggrunden diskret under indholdet.
+.kontakt-body::before {
+	position: fixed;
+	inset: 0;
+	z-index: -1;
+	content: "";
+	background: url("../assets/img/gfx/bg/coffee-splatter.png") center top / cover no-repeat;
+	opacity: 0.11;
+	pointer-events: none;
+}
+
+// Gør navigationens baggrund gennemsigtig, så sidens dekorative baggrund fortsætter bag den.
+.kontakt-body .navbar_root {
+	background: transparent;
+}
+
+// Main er sidens fleksible indholdsdel mellem navigation og footer. Lodret padding skaber afstand omkring kontaktindholdet.
+.kontakt-page {
+	padding: 20px 0 40px;
+}
+
+// Begrænser indholdets bredde og holder det over baggrundslaget.
+.kontakt-section {
+	position: relative;
+	z-index: 1;
+	max-width: 1200px;
+	padding-right: 28px;
+	padding-left: 28px;
+}
+
+// Centrerer introduktionen på mobil.
+.kontakt-intro {
+	margin-bottom: 28px;
+}
+
+.kontakt-intro h1 {
+	margin: 0 0 6px;
+	font-family: "Dosis", sans-serif;
+	font-size: 26px;
+	font-weight: 700;
+	line-height: 1.15;
+}
+
+.kontakt-intro p {
+	margin: 0;
+	color: $morkebrun;
+	font-family: "Onest", sans-serif;
+	font-size: 13px;
+}
+
+// Grid-klassen d-grid opretter kortlayoutet; disse regler bevarer de tilpassede kolonner, afstande og mobilbredde.
+.kontakt-cards {
+	grid-template-columns: minmax(0, 1fr);
+	gap: 16px;
+	max-width: 520px;
+	margin: 0 auto;
+}
+
+// Bootstrap-klassen d-flex styrer kortets flexkolonne; padding, kant, radius og baggrund følger sidens design.
+.kontakt-card {
+	min-width: 0;
+	padding: 16px;
+	border: 1px solid rgba($black, 0.24);
+	border-radius: 9px;
+	background: #fff;
+}
+
+// Billedet fylder kortets indholdsbredde; object-fit beskærer motivet uden at forvrænge det.
+.kontakt-card_image {
+	height: 132px;
+	border-radius: 2px;
+	object-fit: cover;
+	object-position: center;
+}
+
+// Bootstrap samler teksten i en fleksibel kolonne; specialpadding og skrifttype følger sidens design.
+.kontakt-card_content {
+	padding-top: 14px;
+	font-family: "Onest", sans-serif;
+}
+
+// Typografi og afstand for kortets overskrift.
+.kontakt-card_content h2 {
+	margin: 0 0 7px;
+	font-size: 17px;
+	font-weight: 600;
+}
+
+// Beskrivelsen holdes kompakt, så den ikke overdøver kortets handling.
+.kontakt-card_content p {
+	margin: 0 0 16px;
+	color: rgba($black, 0.72);
+	font-size: 12px;
+	line-height: 1.55;
+}
+
+// Bootstrap-klasserne w-100 og mt-auto styrer bredden og placeringen; resten bevarer CTA'ens design.
+.kontakt-card_cta {
+	padding: 8px 16px;
+	background-color: $cta;
+	color: $black;
+	font-family: "Onest", sans-serif;
+	font-size: 12px;
+	font-weight: 500;
+}
+
+// Fra sm-breakpointet står kortene side om side. Bredere billeder og justerede sidelufter følger den nye gridbredde.
+@include media-breakpoint-up(sm) {
+	.kontakt-page {
+		padding: 28px 0 40px;
+	}
+
+	.kontakt-section {
+		padding-right: 12px;
+		padding-left: 12px;
+	}
+
+	.kontakt-intro {
+		margin-bottom: 22px;
+	}
+
+	.kontakt-intro h1 {
+		font-size: 28px;
+	}
+
+	.kontakt-cards {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 18px;
+		max-width: 100%;
+	}
+
+	.kontakt-card {
+		padding: 18px;
+	}
+
+	.kontakt-card_image {
+		height: clamp(100px, 16vw, 190px);
+	}
+}
+
+// Desktoptilpasninger: mere plads omkring indholdet og større kortbilleder, mens kortenes grid bevares.
+@include media-breakpoint-up(lg) {
+	.kontakt-page {
+		padding: 48px 0 200px;
+	}
+
+	.kontakt-body .navbar_menu,
+	.kontakt-body .navbar_body {
+		background-color: transparent !important;
+	}
+
+	.kontakt-intro {
+		margin-bottom: 24px;
+	}
+
+	.kontakt-intro h1 {
+		font-size: 40px;
+		font-weight: 600;
+		line-height: 1;
+	}
+
+	.kontakt-intro p {
+		font-size: 15px;
+		line-height: 1.55;
+	}
+
+	.kontakt-cards {
+		gap: 24px;
+	}
+
+	.kontakt-card {
+		min-height: 260px;
+		padding: 20px;
+		border-radius: 12px;
+	}
+
+	.kontakt-card_image {
+		height: clamp(100px, 16vw, 200px);
+	}
+
+	.kontakt-card_content {
+		padding-top: 12px;
+	}
+
+	.kontakt-card_cta {
+		font-size: 13px;
+	}
+}
+/* -------------- KONTAKT & BOOKING -------------- */
+
 
 //----- Footer -----\\
 .footer {
