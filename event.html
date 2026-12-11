@@ -15,6 +15,9 @@
     <!-- Bootstraps ikoner -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
 
+    <!-- Fontawesome Icons -->
+    <script src="https://kit.fontawesome.com/0c7b47de95.js" crossorigin="anonymous"></script>
+
     <!-- Lucide Icons -->
     <link rel="stylesheet" href="https://unpkg.com/lucide-static@1.88.0/font/lucide.css">
 
@@ -83,30 +86,107 @@
 
 <main class="event-page">
     <!-- Events introduktion -->
-    <section class="container event-intro" aria-labelledby="events-title">
+    <section class="container event-intro px-4" aria-labelledby="events-title">
         <h1 id="events-title">EVENTS</h1>
         <p>Hos KAF HUSET afholder vi alt fra hyggelige og gode oplevelser. Derfor inviterer vi løbende til hyggelige, kreative og anderledes events med plads til både grin, inspiration og nye fællesskaber.</p>
         <p>Uanset om du er til kreative workshops, hyggelige temadage eller sjove arrangementer, er der altid noget at glæde sig til. Tag en veninde, kollega eller familie med, og nyd en stund i et skønt sted midt i byen.</p>
     </section>
 
     <!-- Eventkort -->
-    <section class="container event-list" aria-label="Kommende events">
+    <section class="container event-list px-4" aria-label="Kommende events">
         <div class="row g-3 g-lg-4">
-            <div class="col-6 col-lg-4"><button class="event-card" data-bs-toggle="modal" data-bs-target="#eventModal" data-title="Bag Cookies" data-image="assets/img/gfx/food/cookie_01.png" data-description="Bag lækre cookies, hyg dig og tag dine egne kreationer med hjem." data-date="01.01.2023" data-price="200 kr."><span class="event-card_image bg-pink"><img src="assets/img/gfx/food/cookie_01.png" alt="Chocolate chip cookie"></span><span class="event-card_copy"><strong>Bag Cookies</strong><small>Bag lækre cookies, og nyd en hyggelig stund sammen.</small></span></button></div>
-            <div class="col-6 col-lg-4"><button class="event-card" data-bs-toggle="modal" data-bs-target="#eventModal" data-title="Titty Tirsdag" data-image="assets/img/gfx/food/coffe_01.png" data-description="Kom og vær med til en hyggelig aften med kaffe, kreative aktiviteter og gode grin." data-date="07.02.2023" data-price="150 kr."><span class="event-card_image bg-pink"><img src="assets/img/gfx/food/coffe_01.png" alt="Kaffe og sødt"></span><span class="event-card_copy"><strong>Titty Tirsdag</strong><small>Tag veninderne med til en hyggelig aften.</small></span></button></div>
-            <div class="col-6 col-lg-4"><button class="event-card" data-bs-toggle="modal" data-bs-target="#eventModal" data-title="Find manden i kaf'" data-image="assets/img/gfx/food/coffee-beans_1.png" data-description="Find manden i kaf' og vær med til en sjov, hyggelig oplevelse." data-date="14.02.2023" data-price="100 kr."><span class="event-card_image bg-beige"><img src="assets/img/gfx/food/coffee-beans_1.png" alt="Kaffepose"></span><span class="event-card_copy"><strong>Find manden i kaf'</strong><small>Find ham i kaf' og vær med til en sjov udfordring.</small></span></button></div>
-            <div class="col-6 col-lg-4"><button class="event-card" data-bs-toggle="modal" data-bs-target="#eventModal" data-title="Krea Torsdag" data-image="assets/img/gfx/food/coffe_01.png" data-description="Slip kreativiteten løs med kaffe i koppen og hyggeligt selskab." data-date="02.03.2023" data-price="175 kr."><span class="event-card_image bg-blue"><img src="assets/img/gfx/food/coffe_01.png" alt="Kreativ kaffekop"></span><span class="event-card_copy"><strong>Krea Torsdag</strong><small>Vær kreativ med kaffe i koppen.</small></span></button></div>
-            <div class="col-6 col-lg-4"><button class="event-card" data-bs-toggle="modal" data-bs-target="#eventModal" data-title="Strikke søndag" data-image="assets/img/gfx/food/coffee-beans_2.png" data-description="Tag strikketøjet med, og nyd en afslappet søndag med kaffe." data-date="12.03.2023" data-price="125 kr."><span class="event-card_image bg-orange"><img src="assets/img/gfx/food/coffee-beans_2.png" alt="Garnnøgle"></span><span class="event-card_copy"><strong>Strikke søndag</strong><small>Strik med, mens vi serverer kaffe og hygge.</small></span></button></div>
-            <div class="col-6 col-lg-4"><button class="event-card" data-bs-toggle="modal" data-bs-target="#eventModal" data-title="Murder mystery" data-image="assets/img/gfx/food/coffe_01.png" data-description="Løs mysteriet sammen over en kop kaffe og en spændende aften." data-date="23.03.2023" data-price="225 kr."><span class="event-card_image bg-coral"><img src="assets/img/gfx/food/coffe_01.png" alt="Kaffekop"></span><span class="event-card_copy"><strong>Murder mystery</strong><small>Kan du løse mysteriet? Tag vennerne med.</small></span></button></div>
+
+            <!-- BAG COOKIES -->
+            <div class="col-12 col-sm-6 col-lg-4">
+                <button class="event-card" data-bs-toggle="modal" data-bs-target="#eventModal" data-title="Bag Cookies" data-image="assets/img/gfx/food/cookie_02.png" data-description="Bag lækre cookies, hyg dig og tag dine egne kreationer med hjem." data-date="01.01.2023" data-price="200 kr.">
+                    <span class="event-card_image bg-sand">
+                        <img src="assets/img/gfx/food/cookie_02.png" alt="Chocolate chip cookie">
+                    </span>
+                    <span class="event-card-indhold">
+                        <strong>Bag Cookies</strong>
+                        <small>Bag lækre cookies, og nyd en hyggelig stund sammen.</small>
+                    </span>
+                </button>
+            </div>
+
+            <!-- TIITY TIRSDAG -->
+            <div class="col-12 col-sm-6 col-lg-4">
+                <button class="event-card" data-bs-toggle="modal" data-bs-target="#eventModal" data-title="Titty Tirsdag" data-image="assets/img/gfx/card/titty-tirsdag.png" data-description="Kom og vær med til en hyggelig aften med kaffe, kreative aktiviteter og gode grin." data-date="07.02.2023" data-price="150 kr.">
+                    <span class="event-card_image bg-pink">
+                        <img src="assets/img/gfx/card/titty-tirsdag.png" alt="Kaffe og sødt">
+                    </span>
+                    <span class="event-card-indhold">
+                        <strong>Titty Tirsdag</strong>
+                        <small>Tag veninderne med til en hyggelig aften.</small>
+                    </span>
+                </button>
+            </div>
+
+            <!-- FIND MANDLEN I KAF -->
+            <div class="col-12 col-sm-6 col-lg-4">
+                <button class="event-card" data-bs-toggle="modal" data-bs-target="#eventModal" data-title="Find mandlen i kaf'" data-image="assets/img/gfx/card/mandlenikaf.png" data-description="Find mandlen i kaf' og vær med til en sjov, hyggelig oplevelse." data-date="14.02.2023" data-price="100 kr.">
+                    <span class="event-card_image bg-peach">
+                        <img src="assets/img/gfx/card/mandlenikaf.png" alt="Kaffepose">
+                    </span>
+                    <span class="event-card-indhold">
+                        <strong>Find mandlen i kaf'</strong>
+                        <small>Find mandlen i kaf' og vær med til en sjov udfordring.</small>
+                    </span>
+                </button>
+            </div>
+
+            <!-- MURDER MYSTERY -->
+            <div class="col-12 col-sm-6 col-lg-4">
+                <button class="event-card" data-bs-toggle="modal" data-bs-target="#eventModal" data-title="Murder mystery" data-image="assets/img/gfx/card/murder.png" data-description="Løs mysteriet sammen over en kop kaffe og en spændende aften." data-date="23.03.2023" data-price="225 kr.">
+                    <span class="event-card_image bg-coral">
+                        <img src="assets/img/gfx/card/murder.png" alt="Kaffekop">
+                    </span>
+                    <span class="event-card-indhold">
+                        <strong>Murder mystery</strong>
+                        <small>Kan du løse mysteriet? Tag vennerne med.</small>
+                    </span>
+                </button>
+            </div>
+
+            <!-- STRIKKE SØNDAG -->
+            <div class="col-12 col-sm-6 col-lg-4">
+                <button class="event-card" data-bs-toggle="modal" data-bs-target="#eventModal" data-title="Strikke søndag" data-image="assets/img/gfx/card/garn.png" data-description="Tag strikketøjet med, og nyd en afslappet søndag med kaffe." data-date="12.03.2023" data-price="125 kr.">
+                    <span class="event-card_image bg-blue">
+                        <img src="assets/img/gfx/card/garn.png" alt="Garnnøgle">
+                    </span>
+                    <span class="event-card-indhold">
+                        <strong>Strikke søndag</strong>
+                        <small>Strik med, mens vi serverer kaffe og hygge.</small>
+                    </span>
+                </button>
+            </div>
+
+            <!-- KREA TORSDAG -->
+            <div class="col-12 col-sm-6 col-lg-4">
+                <button class="event-card" data-bs-toggle="modal" data-bs-target="#eventModal" data-title="Krea Torsdag" data-image="assets/img/gfx/card/kreatorsdag.png" data-description="Slip kreativiteten løs med kaffe i koppen og hyggeligt selskab." data-date="02.03.2023" data-price="175 kr.">
+                    <span class="event-card_image bg-purple">
+                        <img src="assets/img/gfx/card/kreatorsdag.png" alt="Kreativ kaffekop">
+                    </span>
+                    <span class="event-card-indhold">
+                        <strong>Krea Torsdag</strong>
+                        <small>Vær kreativ med kaffe i koppen.</small>
+                    </span>
+                </button>
+            </div>
         </div>
     </section>
-    <section class="container event-own">
-        <h2>Dit eget event hos KAF’</h2><p>Har du noget særligt at fejre, eller leder du efter det perfekte rammer til en hyggelig aften med venner, familie eller kolleger? Hos KAF HUSET kan du holde dit eget event i hyggelige omgivelser.</p><a class="btn rounded-pill bg-cta" href="kontakt.html">Book dit event</a>
+
+    <!-- BOOK DIT EGET EVENT -->
+    <section class="container event-bookselv px-4 mt-5 pt-lg-4">
+        <h2>Dit eget event hos KAF’</h2>
+        <p>Har du noget særligt at fejre, eller leder du efter det perfekte rammer til en hyggelig aften med venner, familie eller kolleger? Hos KAF HUSET kan du holde dit eget event i hyggelige omgivelser.</p>
+        <a class="btn rounded-pill bg-cta" href="kontakt.html">Book dit eget event</a>
     </section>
 </main>
 
+
 <!-- Bootstrap event modal -->
-<div class="modal fade" id="eventModal" tabindex="-1" aria-labelledby="eventModalTitle" aria-hidden="true">
+<div class="modal fade px-3" id="eventModal" tabindex="-1" aria-labelledby="eventModalTitle" aria-hidden="true">
     <div class="modal-dialog modal-dialog-centered">
         <div class="modal-content event-modal">
             <header class="event-modal_header">
@@ -116,15 +196,26 @@
             </header>
             <div class="modal-body event-modal_body">
                 <p class="event-modal_description"></p>
-                <div class="event-modal_facts">
-                    <div><i class="bi bi-calendar3" aria-hidden="true"></i><span class="event-modal_date"></span></div>
-                    <div><i class="bi bi-ticket-perforated" aria-hidden="true"></i><span>Pris<br><strong class="event-modal_price"></strong></span></div>
+                <div class="event-modal_facts mt-4">
+                    <div>
+                        <i class="bi bi-calendar" aria-hidden="true"></i>
+                        <span>Dato<br><strong class="event-modal_date"></strong></span>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-coins" aria-hidden="true"></i>
+                        <span>Pris<br><strong class="event-modal_price"></strong></span>
+                    </div>
                 </div>
-                <section class="event-modal_schedule" aria-labelledby="event-schedule-title">
+                <section class="event-modal_schedule pt-3 pt-sm-4" aria-labelledby="event-schedule-title">
                     <h3 id="event-schedule-title"><i class="bi bi-clock" aria-hidden="true"></i> Tidsplan</h3>
-                    <ul><li>16.30 – Velkommen</li><li>16.45 – Introduktion</li><li>17.00 – Eventet går i gang</li><li>19.00 – Tak for i dag</li></ul>
+                    <ul>
+                        <li>16.30 – Velkommen</li>
+                        <li>16.45 – Introduktion</li>
+                        <li>17.00 – Eventet går i gang</li>
+                        <li>19.00 – Tak for i dag</li>
+                    </ul>
                 </section>
-                <a href="kontakt.html" class="btn rounded-pill bg-cta event-modal_cta">Køb billet</a>
+                <a href="kontakt.html" class="mt-2 mt-sm-3 btn rounded-pill bg-cta event-modal_cta">Køb billet</a>
             </div>
         </div>
     </div>
@@ -136,6 +227,9 @@
 <script>
     document.getElementById('eventModal').addEventListener('show.bs.modal', function (event) {
         const card = event.relatedTarget;
+        const header = this.querySelector('.event-modal_header');
+        const imageArea = card.querySelector('.event-card_image');
+        header.style.backgroundColor = window.getComputedStyle(imageArea).backgroundColor;
         this.querySelector('.modal-title').textContent = card.dataset.title;
         const image = this.querySelector('.event-modal_image');
         image.src = card.dataset.image;
