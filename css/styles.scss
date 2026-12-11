@@ -2175,6 +2175,133 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 }
 /* -------------- BOOKING -------------- */
 
+
+/* -------------- KONTAKTFORMULAR -------------- */
+// Tilpasser kontaktformularens lodrette afstande.
+.contact-form-page {
+	padding-top: 0;
+	padding-bottom: 32px;
+}
+
+// Tilpasser overskriften til formularens typografi.
+.contact-form-title {
+	font-family: "Onest", sans-serif;
+}
+
+// Farve og størrelse på introteksten og hjælpeteksten.
+.contact-form-intro,
+.contact-form-help {
+	color: rgba($morkebrun, 0.72);
+	font-size: 12px;
+}
+
+// Holder hjælpeteksten adskilt fra formularfelterne.
+.contact-form-help {
+	font-size: 10px;
+}
+
+// Tilpasser formularlabels til kontaktformularens typografi.
+.contact-form-fields .form-label {
+	font-size: 11px;
+}
+
+// Ensartet størrelse, kant og flade på alle formularfelter.
+.contact-form-control {
+	min-height: 40px;
+	padding: 8px 11px;
+	border-color: rgba($morkebrun, 0.28);
+	border-radius: 7px;
+	background-color: #fff;
+	font-size: 11px;
+}
+
+// Bevarer en diskret fokusmarkering på aktive felter.
+.contact-form-control:focus {
+	border-color: rgba($morkebrun, 0.55);
+	background-color: #fff;
+	box-shadow: 0 0 0 0.15rem rgba($morkebrun, 0.12);
+}
+
+// Gør placeholderteksten tydelig på den lyse feltbaggrund.
+.contact-form-control::placeholder {
+	color: rgba($morkebrun, 0.62);
+	opacity: 1;
+}
+
+// Giver beskedfeltet den ønskede højde.
+.contact-form-message {
+	min-height: 120px;
+}
+
+// Tilpasser CTA-knappens tekststørrelse.
+.contact-form-submit {
+	font-size: 11px;
+}
+
+// Bevarer kontaktformularens kolonnebredder og billedmål på desktop.
+@include media-breakpoint-up(lg) {
+	// Begrænser den samlede bredde og afstanden mellem kolonnerne.
+	.contact-form-layout {
+		max-width: 868px;
+		--bs-gutter-x: 48px;
+	}
+
+	// Tilpasser billedets placering og beskæring.
+	.contact-form-photo-wrap {
+		width: 383px;
+	}
+
+	// Bevarer billedets Figma-proportioner.
+	.contact-form-photo {
+		width: 344px;
+		height: min(636px, calc(100vh - 144px));
+	}
+
+	// Holder formularen centreret i sin kolonne.
+	.contact-form-panel {
+		max-width: 412px;
+	}
+
+	.contact-form-title {
+		font-size: 26px;
+	}
+
+	.contact-form-control {
+		min-height: 39px;
+	}
+}
+
+// Tilpasser formularfelterne til den smallere mobilvisning.
+@include media-breakpoint-down(sm) {
+	// Giver formularen plads til at centreres på mobil.
+	.contact-form-page {
+		min-height: calc(100vh - 80px);
+		padding: 20px 16px 28px;
+	}
+
+	.contact-form-fields .row {
+		--bs-gutter-y: 14px;
+	}
+
+	// Justerer felthøjderne til berøringsskærme.
+	.contact-form-control {
+		min-height: 52px;
+		font-size: 12px;
+	}
+
+	.contact-form-message {
+		min-height: 108px;
+	}
+}
+
+// Giver plads til hele indholdet på lave skærme.
+@media (max-height: 760px) {
+	.contact-form-page {
+		align-items: flex-start !important;
+	}
+}
+/* -------------- KONTAKTFORMULAR -------------- */
+
 //----- Footer -----\\
 .footer {
 	position: relative;

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+
+    <!-- GrundlÃ¦ggende metadata -->
+    <meta charset="utf-8">
+    <meta name="robots" content="All">
+    <meta name="author" content="Udgiver">
+    <meta name="copyright" content="Information om copyright">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Kontaktformular | Kaf Huset</title>
+    <meta name="description" content="Kontakt Kaf Huset med spørgsmål, forespørgsler eller andre ønsker via vores kontaktformular.">
+
+    <!-- Bootstraps ikoner -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <link rel="stylesheet" href="https://unpkg.com/lucide-static@1.88.0/font/lucide.css">
+
+    <!-- Google Fonts (Dosis & Onest) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Onest:wght@100..900&display=swap" rel="stylesheet">
+
+    <!-- Favicon: https://realfavicongenerator.net -->
+    <link rel="icon" type="image/png" href="../assets/favicon/favicon-96x96.png" sizes="96x96"/>
+    <link rel="icon" type="image/svg+xml" href="../assets/favicon/favicon.svg"/>
+    <link rel="shortcut icon" href="../assets/favicon/favicon.ico"/>
+    <link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon/apple-touch-icon.png"/>
+    <meta name="apple-mobile-web-app-title" content="Kaf Huset"/>
+    <link rel="manifest" href="../assets/favicon/site.webmanifest"/>
+
+    <!-- Main stylesheet -->
+    <link href="../css/styles.css" rel="stylesheet" type="text/css">
+
+</head>
+<body class="booking-body">
+
+    <!-- Bootstrap navbar -->
+    <nav class="navbar navbar-expand-lg py-2 navbar_root" aria-label="Hovednavigation">
+        <div class="container-fluid px-4 d-flex align-items-center justify-content-between position-relative navbar_container">
+
+            <!-- Forsidelogo -->
+            <a class="navbar-brand m-0 p-0 navbar_brand" href="../index.html" aria-label="KAF â€“ Forside">
+                <svg class="d-block navbar_logo text-morkebrun" viewBox="0 0 510 444" aria-hidden="true">
+                    <use href="../assets/brand/logo/logo_black.svg#Layer_2-2"></use>
+                </svg>
+            </a>
+
+            <!-- Mobilmenu-knap -->
+            <button class="navbar-toggler p-2 border-0 shadow-none navbar_toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#kafNavbar" aria-controls="kafNavbar" aria-expanded="false" aria-label="Ã…bn navigation">
+                <span class="d-flex flex-column justify-content-between navbar_toggler-icon" aria-hidden="true"><span class="d-block w-100 rounded-pill bg-black"></span><span class="d-block w-100 rounded-pill bg-black"></span><span class="d-block w-100 rounded-pill bg-black"></span></span>
+            </button>
+
+            <!-- Navigationsmenu -->
+            <div class="offcanvas offcanvas-lg offcanvas-end bg-white navbar_menu" tabindex="-1" id="kafNavbar" aria-labelledby="kafNavbarLabel">
+
+                <!-- Mobilmenuens overskrift og lukkeknap -->
+                <div class="offcanvas-header">
+                    <span class="visually-hidden" id="kafNavbarLabel">Hovednavigation</span>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Luk navigation"></button>
+                </div>
+
+                <!-- Menulinks -->
+                <div class="offcanvas-body bg-white p-lg-0 row g-0 flex-column flex-lg-row row-gap-4 text-end navbar_body">
+
+                    <!-- Events og menukort -->
+                    <ul class="navbar-nav col-12 col-lg flex-lg-row justify-content-lg-end gap-4 navbar_nav-left">
+                        <li class="nav-item"><a class="nav-link fw-semibold fs-6 text-morkebrun navbar_link" href="../event.html">Events</a></li>
+                        <li class="nav-item"><a class="nav-link fw-semibold fs-6 text-morkebrun navbar_link" href="../menukort.html">Menukort</a></li>
+                    </ul>
+                    <div class="d-none d-lg-block col-auto px-5 mx-4 pe-none" aria-hidden="true"></div>
+
+                    <!-- Booking og om KAF -->
+                    <ul class="navbar-nav col-12 col-lg flex-lg-row justify-content-lg-start gap-4 navbar_nav-right">
+                        <li class="nav-item"><a class="nav-link fw-semibold fs-6 text-morkebrun navbar_link" href="../kontakt.html" aria-current="page">Book</a></li>
+                        <li class="nav-item"><a class="nav-link fw-semibold fs-6 text-morkebrun navbar_link" href="../about.html">Om KAF</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Kontaktformular -->
+    <main class="booking-page contact-form-page container-fluid d-flex align-items-center">
+        <div class="row align-items-center justify-content-center booking-layout contact-form-layout w-100 mx-auto">
+
+            <!-- Cafébillede på større skærme -->
+            <div class="d-none d-lg-block col-lg-auto booking-photo-wrap contact-form-photo-wrap">
+                <img class="booking-photo contact-form-photo d-block mw-100" src="../assets/img/photos/cafe/cafe_shop_13.jpg" alt="Caféens siddeområde ved de store vinduer">
+            </div>
+
+            <!-- Formularindhold -->
+            <section class="col-12 col-lg booking-panel contact-form-panel text-start w-100 mx-auto" aria-labelledby="contact-form-title">
+                <h1 class="booking-title contact-form-title mb-2 fw-bold" id="contact-form-title">Kontaktformular</h1>
+                <p class="contact-form-intro mb-2">Skriv til Kaf Huset med dine spørgsmål og forespørgsler.</p>
+                <p class="contact-form-help mb-3">Felter med * er påkrævede.</p>
+
+                <!-- Kontaktfelter -->
+                <form class="contact-form-fields">
+                    <div class="row g-3">
+                        <!-- Emne -->
+                        <div class="col-12">
+                            <label class="form-label mb-1 fw-medium text-morkebrun" for="contact-subject">Emne *</label>
+                            <select class="form-select contact-form-control text-morkebrun" id="contact-subject" name="subject" required>
+                                <option value="" selected disabled>Vælg emne</option>
+                                <option value="booking">Booking</option>
+                                <option value="events">Events</option>
+                                <option value="other">Andet</option>
+                            </select>
+                        </div>
+
+                        <!-- Navn -->
+                        <div class="col-12">
+                            <label class="form-label mb-1 fw-medium text-morkebrun" for="contact-name">Navn *</label>
+                            <input class="form-control contact-form-control text-morkebrun" type="text" id="contact-name" name="name" placeholder="Dit navn" autocomplete="name" required>
+                        </div>
+
+                        <!-- E-mail -->
+                        <div class="col-12">
+                            <label class="form-label mb-1 fw-medium text-morkebrun" for="contact-email">E-mail *</label>
+                            <input class="form-control contact-form-control text-morkebrun" type="email" id="contact-email" name="email" placeholder="Din e-mailadresse" autocomplete="email" required>
+                        </div>
+
+                        <!-- Telefonnummer -->
+                        <div class="col-12">
+                            <label class="form-label mb-1 fw-medium text-morkebrun" for="contact-phone">Telefonnummer *</label>
+                            <input class="form-control contact-form-control text-morkebrun" type="tel" id="contact-phone" name="phone" placeholder="Dit telefonnummer" autocomplete="tel" required>
+                        </div>
+
+                        <!-- Besked -->
+                        <div class="col-12">
+                            <label class="form-label mb-1 fw-medium text-morkebrun" for="contact-message">Besked *</label>
+                            <textarea class="form-control contact-form-control contact-form-message text-morkebrun" id="contact-message" name="message" rows="4" placeholder="Skriv din besked her" required></textarea>
+                        </div>
+
+                        <!-- Visuel sendknap -->
+                        <div class="col-12">
+                            <a class="booking-next contact-form-submit btn mt-0 w-100 text-decoration-none text-center" href="confirmation.html">Send besked</a>
+                        </div>
+                    </div>
+                </form>
+            </section>
+        </div>
+    </main>
+
+<!-- Bootstrap scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
