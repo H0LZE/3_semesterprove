@@ -1537,6 +1537,644 @@ $theme-colors: map-merge($theme-colors, $custom-colors);
 /* -------------- KONTAKT & BOOKING -------------- */
 
 
+/* -------------- BOOKING -------------- */
+// Baggrund og grundlayout for bookingtrinnene.
+.booking-body {
+	position: relative;
+	min-height: 100vh;
+	background-color: $white;
+	isolation: isolate;
+}
+
+.booking-body::before {
+	position: fixed;
+	inset: 0;
+	z-index: -1;
+	background-image: url("../assets/img/gfx/bg/coffee-splatter.png");
+	background-position: center;
+	background-size: cover;
+	content: "";
+	opacity: 0.11;
+}
+
+.booking-page {
+	min-height: calc(100vh - 96px);
+	padding: 16px clamp(20px, 3vw, 48px);
+}
+
+// Række med bookingbillede og formular.
+.booking-layout {
+	max-width: 1440px;
+	--bs-gutter-x: clamp(24px, 3vw, 48px);
+}
+
+// Størrelse og beskæring af bookingbilledet.
+.booking-photo-wrap {
+	width: 500px;
+}
+
+.booking-photo {
+	width: 600px;
+	height: 700px;
+	object-fit: cover;
+	border-radius: 2%;
+}
+
+// Afgrænser formularens bredde og centrerer indholdet.
+.booking-panel {
+	max-width: 560px;
+	text-align: center;
+}
+
+// Trinindikatorens rækkefølge og tilstande.
+.booking-steps {
+	max-width: 360px;
+	margin: 0 auto 32px;
+}
+
+.booking-step {
+	color: $morkebrun;
+	font-size: 13px;
+	line-height: 1.2;
+}
+
+.booking-step--active {
+	color: $black;
+	font-weight: 700;
+}
+
+.booking-step i {
+	font-size: 26px;
+	line-height: 1;
+}
+
+.booking-step--pending {
+	color: rgba($morkebrun, 0.42);
+}
+
+// Titel og valg af antal gæster.
+.booking-title {
+	margin: 0 0 20px;
+	color: $morkebrun;
+	font-family: "Dosis", sans-serif;
+	font-size: clamp(24px, 2vw, 32px);
+	font-weight: 500;
+}
+
+// Gæsteknappernes grid og valgte/fokuserede tilstande.
+.booking-guest-options {
+	display: grid;
+	grid-template-columns: repeat(3, minmax(0, 80px));
+	justify-content: center;
+	gap: 12px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.booking-guest-option {
+	position: relative;
+	display: block;
+	height: 80px;
+	cursor: pointer;
+}
+
+.booking-guest-option input {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	opacity: 0;
+}
+
+.booking-guest-option span {
+	display: grid;
+	width: 100%;
+	height: 100%;
+	place-items: center;
+	border: 1px solid rgba($morkebrun, 0.38);
+	border-radius: 22px;
+	background-color: #fff;
+	color: $black;
+	font-size: 26px;
+	font-weight: 600;
+	transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.booking-guest-option input:checked + span {
+	border-color: $cta;
+	background-color: $cta;
+}
+
+.booking-guest-option input:focus-visible + span {
+	outline: 3px solid $morkebrun;
+	outline-offset: 3px;
+}
+
+// Hjælpetekst og primær handling i gæsteformularen.
+.booking-help {
+	margin: 16px 0 0;
+	color: $morkebrun;
+	font-size: 13px;
+}
+
+.booking-help a {
+	color: inherit;
+}
+
+.booking-next {
+	margin-top: 20px;
+	padding: 10px 28px;
+	border: 1px solid $cta;
+	border-radius: 999px;
+	background-color: $cta;
+	color: $black;
+	transition: transform 160ms ease, filter 160ms ease;
+}
+
+.booking-next:hover,
+.booking-next:focus-visible {
+	border-color: $cta;
+	background-color: $cta;
+	color: $black;
+	filter: drop-shadow(0 4px 10px rgba($black, 0.18)) brightness(0.96);
+	transform: translateY(-2px);
+}
+
+.booking-next:active {
+	border-color: $cta;
+	background-color: $cta;
+	color: $black;
+	transform: translateY(0);
+}
+
+// Kalendercontaineren begrænser bredden og afstemmer tekstfarven.
+.booking-calendar {
+	max-width: 360px;
+	color: $morkebrun;
+}
+
+// Månedens overskrift og placering af navigationspile.
+.booking-calendar-heading {
+	margin-bottom: 8px;
+}
+
+// Knapper til månedsskiftet i den statiske kalender.
+.booking-calendar-nav {
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: $morkebrun;
+	font-size: 16px;
+}
+
+.booking-calendar-nav:disabled {
+	opacity: 0.35;
+	cursor: not-allowed;
+}
+
+// Måned og år over datofelterne.
+.booking-calendar-month {
+	margin: 0;
+	font-family: "Onest", sans-serif;
+	font-size: 16px;
+	font-weight: 600;
+}
+
+// Ugedage og kalenderdatoer bruger samme syvkolonners grid.
+.booking-calendar-weekdays,
+.booking-calendar-grid {
+	display: grid;
+	grid-template-columns: repeat(7, minmax(0, 1fr));
+	column-gap: 6px;
+}
+
+.booking-calendar-weekdays {
+	margin-bottom: 8px;
+	font-size: 11px;
+	line-height: 1.2;
+}
+
+// Ensartet afstand mellem kalenderens dato-rækker.
+.booking-calendar-grid {
+	row-gap: 6px;
+}
+
+// Datofelterne genbruger personvælgerens radio-label og hvide felt.
+.booking-calendar-day {
+	height: auto;
+	aspect-ratio: 1;
+}
+
+// Afrunding og tekststørrelse på selve datoerne.
+.booking-calendar-day span {
+	border-radius: 8px;
+	font-size: 14px;
+}
+
+// Datoer uden valgbarhed dæmpes, men beholder den hvide baggrund.
+.booking-calendar-day input:disabled + span {
+	border-color: rgba($morkebrun, 0.08);
+	background-color: $white;
+	color: rgba($morkebrun, 0.28);
+	cursor: not-allowed;
+}
+
+// Tidsvælgeren fordeler de statiske valg i fire kolonner.
+.booking-time-options {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	column-gap: 14px;
+	row-gap: 10px;
+	max-width: 360px;
+	padding: 0;
+	border: 0;
+}
+
+// Tidscellerne genbruger gæstevælgerens border, afrunding og valgmarkering.
+.booking-time-option {
+	height: auto;
+	aspect-ratio: 1;
+}
+
+// Flade og tekststørrelse på tidscellerne.
+.booking-time-option span {
+	background-color: #f5f5f5;
+	font-size: 14px;
+}
+
+// Pile og afstand under tidsvælgeren.
+.booking-time-nav {
+	margin-top: 12px;
+	font-size: 12px;
+}
+
+// Bookingoverblikkets lyse flade, ramme og centrerede indhold.
+.booking-summary {
+	margin: 0 0 12px;
+	padding: 16px 0;
+	border: 1px solid rgba($morkebrun, 0.38);
+	border-radius: 12px;
+	background-color: #f5f5f5;
+	color: $morkebrun;
+	text-align: center;
+}
+
+// Tre lige kolonner med Bootstrap-afstand omkring indholdet.
+.booking-summary-item {
+	min-width: 0;
+}
+
+// Opdeler overblikkets tre kolonner diskret.
+.booking-summary-item + .booking-summary-item {
+	border-left: 1px solid rgba($morkebrun, 0.2);
+}
+
+// Styling af oversigtens labels.
+.booking-summary dt {
+	font-size: 12px;
+	font-weight: 400;
+}
+
+// Styling af de valgte bookingværdier.
+.booking-summary dd {
+	font-size: 14px;
+	font-weight: 700;
+	overflow-wrap: anywhere;
+}
+
+// Labels i kontaktformularen følger bookingens typografi.
+.booking-contact-form .form-label {
+	color: $morkebrun;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+// Ensartet højde, baggrund og kant på kontaktfelterne.
+.booking-contact-control {
+	min-height: 32px;
+	padding: 6px 8px;
+	border-color: rgba($morkebrun, 0.28);
+	border-radius: 12px;
+	background-color: #f5f5f5;
+	color: $black;
+	font-size: 12px;
+}
+
+// Samme fokusmarkering på tekst-, telefon- og e-mailfelter.
+.booking-contact-control:focus {
+	border-color: rgba($morkebrun, 0.55);
+	background-color: #f5f5f5;
+	box-shadow: 0 0 0 0.15rem rgba($morkebrun, 0.12);
+}
+
+// Holder autofyldte felter på samme fladefarve som tomme felter.
+.booking-contact-control:-webkit-autofill,
+.booking-contact-control:-webkit-autofill:hover,
+.booking-contact-control:-webkit-autofill:focus {
+	-webkit-box-shadow: 0 0 0 1000px #f5f5f5 inset;
+	-webkit-text-fill-color: $black;
+}
+
+// Højden på det frie kommentarfelt.
+.booking-contact-comment {
+	min-height: 48px;
+}
+
+// Placeholderen hjælper med kommentarfeltets mulige indhold.
+.booking-contact-comment::placeholder {
+	opacity: 0.5;
+}
+
+// Tekst og afkrydsningsfelt til bookingbetingelserne.
+.booking-contact-terms {
+	color: $morkebrun;
+	font-size: 11px;
+}
+
+.booking-contact-terms .form-check-input {
+	border-color: rgba($morkebrun, 0.32);
+}
+
+// Enkel bekræftelsesside uden bookinglayoutets billede og trinindikator.
+.booking-confirmation-page {
+	padding: 24px 12px;
+}
+
+// Begrænser tekstbredden, mens Bootstrap centrerer indholdsgruppen.
+.booking-confirmation-content {
+	max-width: 352px;
+}
+
+// Grønt bekræftelsesikon med centreret flueben.
+.booking-confirmation-icon {
+	width: 32px;
+	height: 32px;
+	margin-bottom: 10px;
+	font-size: 22px;
+}
+
+// Sikrer, at ikonets tegnlinje centreres præcist i cirklen.
+.booking-confirmation-icon i {
+	display: block;
+	line-height: 1;
+}
+
+// Overskrift og korte besked under ikonet.
+.booking-confirmation-title {
+	margin: 0 0 8px;
+	font-family: "Onest", sans-serif;
+	font-size: 20px;
+	font-weight: 500;
+	line-height: 1.25;
+}
+
+.booking-confirmation-message {
+	margin: 0 0 16px;
+	font-size: 11px;
+	line-height: 1.45;
+}
+
+// Reservationens lyse kort med overskrift og værdier.
+.booking-confirmation-card {
+	padding: 12px 14px;
+	border: 1px solid rgba($morkebrun, 0.3);
+	border-radius: 8px;
+	background-color: #f5f5f5;
+	color: $morkebrun;
+}
+
+// Kortets kompakte overskrift.
+.booking-confirmation-card-title {
+	margin: 0 0 8px;
+	font-size: 9px;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+}
+
+// Reservationens felter får mobilafstand og typografi; Bootstrap står for flexlayoutet.
+.booking-confirmation-item {
+	gap: 12px;
+	padding: 5px 0;
+	font-size: 10px;
+}
+
+// Skiller reservationsfelterne ad med en linje på mobil.
+.booking-confirmation-item + .booking-confirmation-item {
+	border-top: 1px solid rgba($morkebrun, 0.16);
+}
+
+// Labels og værdier i reservationskortet.
+.booking-confirmation-item dt {
+	margin: 0;
+	font-weight: 400;
+}
+
+.booking-confirmation-item dd {
+	font-weight: 700;
+}
+
+// Afbestillingsfrist og knap til forsiden.
+.booking-confirmation-cancellation {
+	margin: 16px 0 0;
+	font-size: 10px;
+}
+
+// Tilbageknappen genbruger bookingens fælles CTA- og hover-styling.
+.booking-confirmation-home {
+	width: 214px;
+	max-width: 100%;
+	padding: 8px 26px;
+	font-size: 11px;
+	font-weight: 600;
+}
+
+@include media-breakpoint-up(md) {
+	/* Viser reservationens værdier i tre kolonner på større skærme. */
+	.booking-confirmation-item {
+		padding: 0 8px;
+	}
+
+	// Tilpasser indrykning ved første og sidste kolonne.
+	.booking-confirmation-item:first-child {
+		padding-left: 0;
+	}
+
+	.booking-confirmation-item:last-child {
+		padding-right: 0;
+	}
+
+	.booking-confirmation-item + .booking-confirmation-item {
+		border-top: 0;
+		border-left: 1px solid rgba($morkebrun, 0.16);
+	}
+}
+
+@include media-breakpoint-up(lg) {
+	// Udnytter desktoppladsen med en større, men stadig afgrænset indholdsgruppe.
+	.booking-confirmation-content {
+		max-width: 440px;
+	}
+
+	.booking-confirmation-icon {
+		width: 44px;
+		height: 44px;
+		margin-bottom: 16px;
+		font-size: 32px;
+	}
+
+	.booking-confirmation-title {
+		margin-bottom: 12px;
+		font-size: 24px;
+	}
+
+	.booking-confirmation-message {
+		margin-bottom: 24px;
+		font-size: 13px;
+	}
+
+	.booking-confirmation-card {
+		padding: 16px 18px;
+	}
+
+	.booking-confirmation-card-title {
+		margin-bottom: 10px;
+		font-size: 10px;
+	}
+
+	.booking-confirmation-item {
+		font-size: 12px;
+	}
+
+	.booking-confirmation-cancellation {
+		margin-top: 20px;
+		font-size: 12px;
+	}
+
+	.booking-confirmation-home {
+		width: 260px;
+		padding: 10px 28px;
+		font-size: 13px;
+	}
+}
+
+@include media-breakpoint-down(sm) {
+	/* Skalerer bekræftelseselementerne til mobilens smallere flade. */
+	.booking-confirmation-icon {
+		width: 28px;
+		height: 28px;
+		font-size: 19px;
+	}
+
+	.booking-confirmation-title {
+		font-size: 15px;
+	}
+
+	.booking-confirmation-message {
+		font-size: 10px;
+	}
+
+	.booking-confirmation-card-title {
+		font-size: 8px;
+	}
+
+	.booking-confirmation-item {
+		font-size: 9px;
+	}
+
+	.booking-confirmation-home {
+		width: 100%;
+	}
+}
+
+@include media-breakpoint-up(lg) {
+	/* Tilpasser bookinglayoutet på store skærme. */
+	.booking-page {
+		min-height: calc(100vh - 120px);
+		padding-top: 0;
+		padding-bottom: 0;
+	}
+
+	.booking-layout {
+		max-width: 1200px;
+		--bs-gutter-x: 48px;
+	}
+
+	.booking-photo,
+	.booking-photo-wrap {
+		width: 520px;
+	}
+
+	.booking-photo {
+		height: min(624px, calc(100vh - 120px));
+	}
+
+	.booking-panel {
+		max-width: 520px;
+	}
+
+	.booking-steps {
+		margin-bottom: 48px;
+	}
+}
+
+@include media-breakpoint-down(sm) {
+	/* Tilpasser afstand og gæsteknapper på små skærme. */
+	.booking-page {
+		min-height: calc(100vh - 80px);
+		padding: 24px 20px 32px;
+	}
+
+	.booking-steps {
+		margin-bottom: 32px;
+	}
+
+	.booking-guest-options {
+		grid-template-columns: repeat(3, minmax(0, 62px));
+		gap: 12px;
+	}
+
+	.booking-guest-option {
+		height: 62px;
+	}
+
+	.booking-guest-option span {
+		border-radius: 18px;
+		font-size: 22px;
+	}
+
+	/* Holder kalenderens felter kompakte på små skærme. */
+	.booking-calendar-weekdays,
+	.booking-calendar-grid {
+		column-gap: 4px;
+	}
+
+	.booking-calendar-weekdays {
+		font-size: 10px;
+	}
+
+	.booking-calendar-grid {
+		row-gap: 4px;
+	}
+
+	.booking-calendar-day {
+		height: auto;
+	}
+
+	.booking-calendar-day span {
+		border-radius: 6px;
+		font-size: 11px;
+	}
+
+	// Bevarer de kompakte mellemrum på mobil.
+	.booking-time-options {
+		gap: 6px;
+	}
+
+}
+/* -------------- BOOKING -------------- */
+
 //----- Footer -----\\
 .footer {
 	position: relative;

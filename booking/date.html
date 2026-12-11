@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+
+	<!-- GrundlÃ¦ggende metadata -->
+	<meta charset="utf-8">
+	<meta name="robots" content="All">
+	<meta name="author" content="Udgiver">
+	<meta name="copyright" content="Information om copyright">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title>Hvad dato? | Kaf huset</title>
+	<meta name="description" content="LÃ¦s mere om Kaf Huset, og find information om stedet, menuen og kommende arrangementer.">
+
+	<!-- Bootstraps ikoner -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+	<!-- Lucide Icons -->
+	<link rel="stylesheet" href="https://unpkg.com/lucide-static@1.88.0/font/lucide.css">
+
+	<!-- Google Fonts (Dosis & Onest) -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Onest:wght@100..900&display=swap" rel="stylesheet">
+
+	<!-- Favicon: https://realfavicongenerator.net -->
+	<link rel="icon" type="image/png" href="../assets/favicon/favicon-96x96.png" sizes="96x96"/>
+	<link rel="icon" type="image/svg+xml" href="../assets/favicon/favicon.svg"/>
+	<link rel="shortcut icon" href="../assets/favicon/favicon.ico"/>
+	<link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon/apple-touch-icon.png"/>
+	<meta name="apple-mobile-web-app-title" content="Kaf Huset"/>
+	<link rel="manifest" href="../assets/favicon/site.webmanifest"/>
+
+	<!-- Main stylesheet -->
+	<link href="../css/styles.css" rel="stylesheet" type="text/css">
+
+</head>
+<body class="booking-body">
+
+<!------- BOOTSTRAP NAVBAR ------->
+<nav class="navbar navbar-expand-lg py-2 navbar_root" aria-label="Hovednavigation">
+	<div class="container-fluid px-4 d-flex align-items-center justify-content-between position-relative navbar_container">
+
+		<!-- Forsidelogo -->
+		<a class="navbar-brand m-0 p-0 navbar_brand" href="../index.html" aria-label="KAF â€“ Forside">
+			<svg class="d-block navbar_logo text-morkebrun" viewBox="0 0 510 444" aria-hidden="true"><use href="../assets/brand/logo/logo_black.svg#Layer_2-2"></use></svg>
+		</a>
+
+		<!-- Mobilmenu-knap -->
+		<button class="navbar-toggler p-2 border-0 shadow-none navbar_toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#kafNavbar" aria-controls="kafNavbar" aria-expanded="false" aria-label="Ã…bn navigation">
+			<span class="d-flex flex-column justify-content-between navbar_toggler-icon" aria-hidden="true"><span class="d-block w-100 rounded-pill bg-black"></span><span class="d-block w-100 rounded-pill bg-black"></span><span class="d-block w-100 rounded-pill bg-black"></span></span>
+		</button>
+
+		<!-- Navigationsmenu -->
+		<div class="offcanvas offcanvas-lg offcanvas-end bg-white navbar_menu" tabindex="-1" id="kafNavbar" aria-labelledby="kafNavbarLabel">
+
+			<!-- Mobilmenuens overskrift og lukkeknap -->
+			<div class="offcanvas-header">
+				<span class="visually-hidden" id="kafNavbarLabel">Hovednavigation</span>
+				<button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Luk navigation"></button>
+			</div>
+
+			<!-- Menulinks -->
+			<div class="offcanvas-body bg-white p-lg-0 row g-0 flex-column flex-lg-row row-gap-4 text-end navbar_body">
+
+				<!-- Events og menukort -->
+				<ul class="navbar-nav col-12 col-lg flex-lg-row justify-content-lg-end gap-4 navbar_nav-left">
+					<li class="nav-item"><a class="nav-link fw-semibold fs-6 text-morkebrun navbar_link" href="../event.html">Events</a></li>
+					<li class="nav-item"><a class="nav-link fw-semibold fs-6 text-morkebrun navbar_link" href="../menukort.html">Menukort</a></li>
+				</ul>
+				<div class="d-none d-lg-block col-auto px-5 mx-4 pe-none" aria-hidden="true"></div>
+
+				<!-- Booking og om KAF -->
+				<ul class="navbar-nav col-12 col-lg flex-lg-row justify-content-lg-start gap-4 navbar_nav-right">
+					<li class="nav-item"><a class="nav-link fw-semibold fs-6 text-morkebrun navbar_link" href="../kontakt.html" aria-current="page">Book</a></li>
+					<li class="nav-item"><a class="nav-link fw-semibold fs-6 text-morkebrun navbar_link" href="../about.html">Om KAF</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+</nav>
+
+<!-- Bookingindhold -->
+<main class="booking-page container-fluid d-flex align-items-center">
+	<div class="row align-items-center justify-content-center booking-layout w-100 mx-auto">
+
+		<!-- Cafébillede på større skærme -->
+		<div class="d-none d-lg-block col-lg-auto booking-photo-wrap">
+			<img class="booking-photo d-block mw-100" src="../assets/img/photos/cafe/cafe_shop_11.jpg" alt="Caféens siddeområde ved vinduet">
+		</div>
+
+		<section class="col-12 col-lg booking-panel w-100 mx-auto" aria-labelledby="booking-title">
+
+			<!-- Bookingens trinindikator -->
+			<nav class="booking-steps d-flex align-items-start justify-content-between mx-auto" aria-label="Bookingtrin">
+				<a class="booking-step d-flex flex-column align-items-center gap-1 text-decoration-none" href="guests.html" aria-label="Gæster, gennemført">
+					<i class="bi bi-person" aria-hidden="true"></i><span>Gæster</span>
+				</a>
+				<a class="booking-step d-flex flex-column align-items-center gap-1 text-decoration-none booking-step--active" href="date.html" aria-current="step">
+					<i class="bi bi-calendar3" aria-hidden="true"></i><span>Dato</span>
+				</a>
+				<span class="booking-step d-flex flex-column align-items-center gap-1 booking-step--pending"><i class="bi bi-clock" aria-hidden="true"></i><span>Tid</span></span>
+				<span class="booking-step d-flex flex-column align-items-center gap-1 booking-step--pending"><i class="bi bi-check-circle" aria-hidden="true"></i><span>Bekræft</span></span>
+			</nav>
+
+			<h1 class="visually-hidden" id="booking-title">Vælg en dato</h1>
+
+			<!-- Kalender til valg af reservationsdato -->
+			<form class="mb-0" action="time.html" method="get" data-booking-date-form>
+				<div class="booking-calendar mx-auto" role="group" aria-label="Vælg en reservationsdato">
+
+					<!-- Måned og navigation -->
+					<div class="booking-calendar-heading d-flex align-items-center justify-content-between">
+						<button class="booking-calendar-nav d-flex align-items-center justify-content-center" type="button" aria-label="Forrige måned" disabled>
+							<i class="bi bi-chevron-left" aria-hidden="true"></i>
+						</button>
+						<h2 class="booking-calendar-month">december 2026</h2>
+						<button class="booking-calendar-nav d-flex align-items-center justify-content-center" type="button" aria-label="Næste måned" disabled>
+							<i class="bi bi-chevron-right" aria-hidden="true"></i>
+						</button>
+					</div>
+
+					<!-- Ugedage fra mandag til søndag -->
+					<div class="booking-calendar-weekdays" aria-hidden="true">
+						<span class="text-center">ma</span>
+						<span class="text-center">ti</span>
+						<span class="text-center">on</span>
+						<span class="text-center">to</span>
+						<span class="text-center">fr</span>
+						<span class="text-center">lø</span>
+						<span class="text-center">sø</span>
+					</div>
+
+					<!-- Kalenderdatoer i december 2026 -->
+					<div class="booking-calendar-grid" role="group" aria-label="Dage i december 2026">
+
+						<!-- Tom mandagscelle; måneden starter tirsdag -->
+						<span aria-hidden="true"></span>
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-01" aria-label="1. december 2026" disabled>
+							<span>1</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-02" aria-label="2. december 2026" disabled>
+							<span>2</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-03" aria-label="3. december 2026" disabled>
+							<span>3</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-04" aria-label="4. december 2026" disabled>
+							<span>4</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-05" aria-label="5. december 2026" disabled>
+							<span>5</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-06" aria-label="6. december 2026" disabled>
+							<span>6</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-07" aria-label="7. december 2026" disabled>
+							<span>7</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-08" aria-label="8. december 2026" disabled>
+							<span>8</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-09" aria-label="9. december 2026" disabled>
+							<span>9</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-10" aria-label="10. december 2026" disabled>
+							<span>10</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-11" aria-label="11. december 2026" required>
+							<span>11</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-12" aria-label="12. december 2026">
+							<span>12</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-13" aria-label="13. december 2026">
+							<span>13</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-14" aria-label="14. december 2026">
+							<span>14</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-15" aria-label="15. december 2026">
+							<span>15</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-16" aria-label="16. december 2026">
+							<span>16</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-17" aria-label="17. december 2026">
+							<span>17</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-18" aria-label="18. december 2026">
+							<span>18</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-19" aria-label="19. december 2026">
+							<span>19</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-20" aria-label="20. december 2026">
+							<span>20</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-21" aria-label="21. december 2026">
+							<span>21</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-22" aria-label="22. december 2026">
+							<span>22</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-23" aria-label="23. december 2026">
+							<span>23</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-24" aria-label="24. december 2026">
+							<span>24</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-25" aria-label="25. december 2026">
+							<span>25</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-26" aria-label="26. december 2026">
+							<span>26</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-27" aria-label="27. december 2026">
+							<span>27</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-28" aria-label="28. december 2026">
+							<span>28</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-29" aria-label="29. december 2026">
+							<span>29</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-30" aria-label="30. december 2026">
+							<span>30</span>
+						</label>
+
+						<label class="booking-guest-option booking-calendar-day w-100">
+							<input type="radio" name="date" value="2026-12-31" aria-label="31. december 2026">
+							<span>31</span>
+
+						</label>
+					</div>
+				</div>
+
+				<!-- Fortsæt -->
+				<button class="booking-next btn" type="submit">Fortsæt</button>
+
+			</form>
+
+		</section>
+
+	</div>
+</main>
+
+<!------- SCRIPTS ------->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="../assets/js/booking.js" defer></script>
+
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+
+	<!-- GrundlÃ¦ggende metadata -->
+	<meta charset="utf-8">
+	<meta name="robots" content="All">
+	<meta name="author" content="Udgiver">
+	<meta name="copyright" content="Information om copyright">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+
+	<title>Hvad tid? | Kaf huset</title>
+	<meta name="description" content="LÃ¦s mere om Kaf Huset, og find information om stedet, menuen og kommende arrangementer.">
+
+	<!-- Bootstraps ikoner -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+	<!-- Lucide Icons -->
+	<link rel="stylesheet" href="https://unpkg.com/lucide-static@1.88.0/font/lucide.css">
+
+	<!-- Google Fonts (Dosis & Onest) -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Onest:wght@100..900&display=swap" rel="stylesheet">
+
+	<!-- Favicon: https://realfavicongenerator.net -->
+	<link rel="icon" type="image/png" href="../assets/favicon/favicon-96x96.png" sizes="96x96"/>
+	<link rel="icon" type="image/svg+xml" href="../assets/favicon/favicon.svg"/>
+	<link rel="shortcut icon" href="../assets/favicon/favicon.ico"/>
+	<link rel="apple-touch-icon" sizes="180x180" href="../assets/favicon/apple-touch-icon.png"/>
+	<meta name="apple-mobile-web-app-title" content="Kaf Huset"/>
+	<link rel="manifest" href="../assets/favicon/site.webmanifest"/>
+
+	<!-- Main stylesheet -->
+	<link href="../css/styles.css" rel="stylesheet" type="text/css">
+
+</head>
+<body class="booking-body">
+
+<!------- BOOTSTRAP NAVBAR ------->
+<nav class="navbar navbar-expand-lg py-2 navbar_root" aria-label="Hovednavigation">
+	<div class="container-fluid px-4 d-flex align-items-center justify-content-between position-relative navbar_container">
+
+		<!-- Forsidelogo -->
+		<a class="navbar-brand m-0 p-0 navbar_brand" href="../index.html" aria-label="KAF â€“ Forside">
+			<svg class="d-block navbar_logo text-morkebrun" viewBox="0 0 510 444" aria-hidden="true"><use href="../assets/brand/logo/logo_black.svg#Layer_2-2"></use></svg>
+		</a>
+
+		<!-- Mobilmenu-knap -->
+		<button class="navbar-toggler p-2 border-0 shadow-none navbar_toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#kafNavbar" aria-controls="kafNavbar" aria-expanded="false" aria-label="Ã…bn navigation">
+			<span class="d-flex flex-column justify-content-between navbar_toggler-icon" aria-hidden="true"><span class="d-block w-100 rounded-pill bg-black"></span><span class="d-block w-100 rounded-pill bg-black"></span><span class="d-block w-100 rounded-pill bg-black"></span></span>
+		</button>
+
+		<!-- Navigationsmenu -->
+		<div class="offcanvas offcanvas-lg offcanvas-end bg-white navbar_menu" tabindex="-1" id="kafNavbar" aria-labelledby="kafNavbarLabel">
+
+			<!-- Mobilmenuens overskrift og lukkeknap -->
+			<div class="offcanvas-header">
+				<span class="visually-hidden" id="kafNavbarLabel">Hovednavigation</span>
+				<button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Luk navigation"></button>
+			</div>
+
+			<!-- Menulinks -->
+			<div class="offcanvas-body bg-white p-lg-0 row g-0 flex-column flex-lg-row row-gap-4 text-end navbar_body">
+
+				<!-- Events og menukort -->
+				<ul class="navbar-nav col-12 col-lg flex-lg-row justify-content-lg-end gap-4 navbar_nav-left">
+					<li class="nav-item"><a class="nav-link fw-semibold fs-6 text-morkebrun navbar_link" href="../event.html">Events</a></li>
+					<li class="nav-item"><a class="nav-link fw-semibold fs-6 text-morkebrun navbar_link" href="../menukort.html">Menukort</a></li>
+				</ul>
+				<div class="d-none d-lg-block col-auto px-5 mx-4 pe-none" aria-hidden="true"></div>
+
+				<!-- Booking og om KAF -->
+				<ul class="navbar-nav col-12 col-lg flex-lg-row justify-content-lg-start gap-4 navbar_nav-right">
+					<li class="nav-item"><a class="nav-link fw-semibold fs-6 text-morkebrun navbar_link" href="../kontakt.html" aria-current="page">Book</a></li>
+					<li class="nav-item"><a class="nav-link fw-semibold fs-6 text-morkebrun navbar_link" href="../about.html">Om KAF</a></li>
+				</ul>
+			</div>
+		</div>
+	</div>
+</nav>
+
+<!-- Bookingindhold -->
+<main class="booking-page container-fluid d-flex align-items-center">
+	<div class="row align-items-center justify-content-center booking-layout w-100 mx-auto">
+
+        <!-- Cafébillede på større skærme -->
+		<div class="d-none d-lg-block col-lg-auto booking-photo-wrap">
+			<img class="booking-photo d-block mw-100" src="../assets/img/photos/cafe/cafe_shop_1.jpg" alt="Caféens siddeområde ved vinduet">
+		</div>
+
+		<section class="col-12 col-lg booking-panel w-100 mx-auto" aria-labelledby="booking-title">
+
+            <!-- Bookingens trinindikator -->
+			<nav class="booking-steps d-flex align-items-start justify-content-between mx-auto" aria-label="Bookingtrin">
+				<a class="booking-step d-flex flex-column align-items-center gap-1 text-decoration-none" href="guests.html" aria-label="Gæster, gennemført">
+					<i class="bi bi-person" aria-hidden="true"></i><span>Gæster</span>
+				</a>
+				<a class="booking-step d-flex flex-column align-items-center gap-1 text-decoration-none" href="date.html" aria-label="Dato, gennemført">
+					<i class="bi bi-calendar3" aria-hidden="true"></i><span>Dato</span>
+				</a>
+				<span class="booking-step booking-step--active d-flex flex-column align-items-center gap-1" aria-current="step"><i class="bi bi-clock" aria-hidden="true"></i><span>Tid</span></span>
+				<span class="booking-step d-flex flex-column align-items-center gap-1 booking-step--pending"><i class="bi bi-check-circle" aria-hidden="true"></i><span>Bekræft</span></span>
+			</nav>
+
+			<h1 class="visually-hidden" id="booking-title">Vælg et tidspunkt</h1>
+
+			<!-- Valg af bookingtidspunkt -->
+			<form class="mb-0" action="contact-details.html" method="get" data-booking-time-form>
+				<fieldset class="booking-time-options mx-auto" aria-label="Vælg et tidspunkt">
+
+                    <!-- Række 1 -->
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="10:00" required><span>10:00</span></label>
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="10:30"><span>10:30</span></label>
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="11:00"><span>11:00</span></label>
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="11:30"><span>11:30</span></label>
+
+                    <!-- Række 2 -->
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="12:00"><span>12:00</span></label>
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="12:30"><span>12:30</span></label>
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="13:00"><span>13:00</span></label>
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="13:30"><span>13:30</span></label>
+
+                    <!-- Række 3 -->
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="14:00"><span>14:00</span></label>
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="14:30"><span>14:30</span></label>
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="15:00"><span>15:00</span></label>
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="15:30"><span>15:30</span></label>
+
+					<!-- Række 4 -->
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="16:00"><span>16:00</span></label>
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="16:30"><span>16:30</span></label>
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="17:00"><span>17:00</span></label>
+					<label class="booking-guest-option booking-time-option"><input type="radio" name="time" value="17:30"><span>17:30</span></label>
+				</fieldset>
+
+				<!-- Dekorativ navigation og fortsætknap -->
+				<div class="booking-time-nav d-flex justify-content-center gap-3 text-black" aria-hidden="true">
+					<i class="bi bi-chevron-left"></i><i class="bi bi-chevron-right"></i>
+
+                </div>
+
+                <!-- Fortsæt -->
+                <button class="booking-next btn" type="submit">Fortsæt</button>
+
+            </form>
+
+		</section>
+	</div>
+</main>
+
+
+<!------- SCRIPTS ------->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="../assets/js/booking.js" defer></script>
+
+</body>
+</html>
