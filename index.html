@@ -114,7 +114,7 @@
 	<section class="kaf-intro position-relative z-0 bg-brun text-white" aria-labelledby="kaf-intro-title">
 
 		<!-- KAF HUSET indhold -->
-		<div class="kaf-intro_content mx-auto d-lg-flex align-items-lg-start justify-content-lg-between">
+		<div class="kaf-intro_content mx-auto d-lg-flex align-items-lg-start justify-content-lg-between" data-scroll-reveal>
 			<div class="kaf-intro_copy">
 
 				<!-- Overskrift og introduktion -->
@@ -146,7 +146,7 @@
 		</picture>
 
 		<!-- Link til menukortet -->
-		<a class="btn rounded-pill bg-cta text-black position-absolute top-0 start-50 z-1 menu-divider_link" href="menukort.html"><span class="d-lg-none">MENUKORT</span><span class="d-none d-lg-inline">SE MENUKORTET</span></a>
+		<a class="btn rounded-pill bg-cta text-black position-absolute top-0 start-50 z-1 menu-divider_link" href="menukort.html" data-scroll-reveal><span class="d-lg-none">MENUKORT</span><span class="d-none d-lg-inline">SE MENUKORTET</span></a>
 	</section>
 
 	<!------- MÅNEDENS FAVORITTER SEKTION ------->
@@ -156,7 +156,7 @@
 		<div class="monthly_desktop d-none d-lg-flex flex-column position-relative">
 
 			<!-- Månedens favorit -->
-			<article class="monthly_feature monthly_feature--favorite d-flex align-items-center">
+			<article class="monthly_feature monthly_feature--favorite d-flex align-items-center" data-scroll-reveal>
 
 				<!-- Kaffebillede -->
 				<img class="monthly_product monthly_product--coffee" src="assets/img/gfx/food/coffe_01.png" alt="Iced coffee med isterninger">
@@ -174,7 +174,7 @@
 			</article>
 
 			<!-- Månedens cookie -->
-			<article class="monthly_feature monthly_feature--cookie d-flex align-items-center">
+			<article class="monthly_feature monthly_feature--cookie d-flex align-items-center" data-scroll-reveal>
 				<div class="monthly_copy">
 
 					<!-- Overskrift og beskrivelse -->
@@ -194,7 +194,7 @@
 		</div>
 
 		<!-- Mobilvisning af månedens favoritter -->
-		<div class="monthly_mobile d-lg-none position-relative" data-monthly-carousel>
+		<div class="monthly_mobile d-lg-none position-relative" data-monthly-carousel data-scroll-reveal>
 
 			<!-- Carousels synlige område og kortspor -->
 			<div class="monthly_viewport position-relative w-100 overflow-hidden">
@@ -248,14 +248,14 @@
 
 	<!------- DET DE' SKER SEKTION ------->
 	<section class="events-section bg-brun text-white text-center overflow-hidden" aria-labelledby="events-title " data-events-carousel >
-		<div class="container">
+		<div class="container" data-scroll-reveal>
 
 			<!-- Sektionstitel og introduktion -->
 			<h2 class="kaf-intro_title mb-1 mt-5" id="events-title">DET DE’ SKER</h2>
 			<p class="events-intro kaf-intro_description mb-0">Små øjeblikke, store kaffepauser. Her er lidt af livet i huset.</p>
 
 			<!-- Eventkort og carousel -->
-			<div class="events-viewport" data-events-viewport>
+			<div class="events-viewport" data-events-viewport data-event-card-stagger>
 				<div class="events-track d-flex" data-events-track>
 
 					<!-- Cookiekort -->
@@ -309,7 +309,7 @@
 	<section class="insta-section" aria-labelledby="insta-title" data-insta-carousel>
 		
 		<!-- Samlet tekstområde, så overskrift og beskrivelse står på linje over carousellen. -->
-		<div class="insta-content">
+		<div class="insta-content" data-scroll-reveal>
 			
 			<!-- Overskriften linker til KAF Husets Instagram-profil og navngiver sektionen. -->
 			<h2 class="insta-heading" id="insta-title"><a class="insta-title" href="https://www.instagram.com/kafhuset/" target="_blank" rel="noopener noreferrer">#KAFHUSET</a></h2>
@@ -320,7 +320,7 @@
 		</div>
 		
 		<!-- Carousel-wrapperen placerer desktopknapperne på hver sin side af opslagene. -->
-		<div class="insta-carousel">
+		<div class="insta-carousel" data-scroll-reveal>
 			
 			<!-- JavaScript bruger data-attributten til at flytte ét opslag tilbage. -->
 			<button class="insta-arrow insta-arrow--previous" type="button" data-insta-previous aria-label="Vis forrige Instagram-opslag"></button>
@@ -388,6 +388,9 @@
 <script src="assets/js/events-carousel.js" defer></script>
 <script src="assets/js/insta-carousel.js" defer></script>
 <script type="module" src="assets/js/ani/smooth_scroll.js"></script>
+<script type="module" src="assets/js/ani/hero-animation.js"></script>
+<script type="module" src="assets/js/ani/scroll-reveal.js"></script>
+<script type="module" src="assets/js/ani/events-card-stagger.js"></script>
 
 
 </body>

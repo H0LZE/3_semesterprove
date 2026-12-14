@@ -86,14 +86,14 @@
 
 <main class="event-page">
     <!-- Events introduktion -->
-    <section class="container event-intro px-4" aria-labelledby="events-title">
+    <section class="container event-intro px-4" aria-labelledby="events-title" data-scroll-reveal>
         <h1 id="events-title">EVENTS</h1>
         <p>Hos KAF HUSET afholder vi alt fra hyggelige og gode oplevelser. Derfor inviterer vi løbende til hyggelige, kreative og anderledes events med plads til både grin, inspiration og nye fællesskaber.</p>
         <p>Uanset om du er til kreative workshops, hyggelige temadage eller sjove arrangementer, er der altid noget at glæde sig til. Tag en veninde, kollega eller familie med, og nyd en stund i et skønt sted midt i byen.</p>
     </section>
 
     <!-- Eventkort -->
-    <section class="container event-list px-4" aria-label="Kommende events">
+    <section class="container event-list px-4" aria-label="Kommende events" data-event-card-stagger>
         <div class="row g-3 g-lg-4">
 
             <!-- BAG COOKIES -->
@@ -177,7 +177,7 @@
     </section>
 
     <!-- BOOK DIT EGET EVENT -->
-    <section class="container event-bookselv px-4 mt-5 pt-lg-4">
+    <section class="container event-bookselv px-4 mt-5 pt-lg-4" data-scroll-reveal>
         <h2>Dit eget event hos KAF’</h2>
         <p>Har du noget særligt at fejre, eller leder du efter det perfekte rammer til en hyggelig aften med venner, familie eller kolleger? Hos KAF HUSET kan du holde dit eget event i hyggelige omgivelser.</p>
         <a class="btn rounded-pill bg-cta" href="kontakt.html">Book dit eget event</a>
@@ -278,5 +278,7 @@
     });
 </script>
 <script type="module" src="assets/js/ani/smooth_scroll.js"></script>
+<script type="module" src="assets/js/ani/scroll-reveal.js"></script>
+<script type="module" src="assets/js/ani/events-card-stagger.js"></script>
 </body>
 </html>
