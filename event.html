@@ -262,23 +262,9 @@
 
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-<script>
-    document.getElementById('eventModal').addEventListener('show.bs.modal', function (event) {
-        const card = event.relatedTarget;
-        const header = this.querySelector('.event-modal_header');
-        const imageArea = card.querySelector('.event-card_image');
-        header.style.backgroundColor = window.getComputedStyle(imageArea).backgroundColor;
-        this.querySelector('.modal-title').textContent = card.dataset.title;
-        const image = this.querySelector('.event-modal_image');
-        image.src = card.dataset.image;
-        image.alt = card.dataset.title;
-        this.querySelector('.event-modal_description').textContent = card.dataset.description;
-        this.querySelector('.event-modal_date').textContent = card.dataset.date;
-        this.querySelector('.event-modal_price').textContent = card.dataset.price;
-    });
-</script>
 <script type="module" src="assets/js/ani/smooth_scroll.js"></script>
 <script type="module" src="assets/js/ani/scroll-reveal.js"></script>
 <script type="module" src="assets/js/ani/events-card-stagger.js"></script>
+<script type="module" src="assets/js/eventmodal.js"></script>
 </body>
 </html>
